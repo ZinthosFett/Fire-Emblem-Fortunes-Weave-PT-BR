@@ -1,22 +1,32 @@
 # Ferramentas / Tools
 
-Ferramentas para colaboradores, não necessárias para jogar. / Contributor tools only; not required to play.
+## Validar a estrutura do patch / Validate patch structure
 
-- `validar_e_exportar.py`: novo utilitário offline para validar um ZIP de tradução contra MSBT originais locais e opcionalmente exportar pares de mensagens em JSONL, incluindo bytes hex para controles. / New offline utility to validate a translation ZIP against local original MSBT resources and optionally export message pairs as JSONL with raw hex controls.
-- `fe_gender_patcher.py`: ferramenta histórica experimental BAT23, também fornece funções MSBT/Zstandard. O CLI original exige a estrutura histórica `FEFW/saida/romfs/Msg/USen`; leia o código e adapte a entrada local antes de usar. O formato de gênero é inferido; teste no jogo. / Historical experimental BAT23 tool; original CLI expects the old archive layout. Read/adapt before use; test runtime behavior.
-- `trava_terminologia_v22.py`: catálogo de regras e funções de auditoria. / Historical terminology rules and audit functions.
-- `revisar_codex_cenas_low_agrupado_v22.py`, `validar_base_zip.py`: referência histórica, não motor certificado para o CRIVO 5.2. Dependem de dados e configuração do projeto antigo. / Historical references, not a certified CRIVO 5.2 engine; require old project data and configuration.
-- `historico/`: documentação original das ferramentas. / Original tool documentation.
+`validar_e_exportar.py` confere os arquivos do patch contra a pasta `USen` da sua RomFS extraída. O argumento opcional `--jsonl` exporta pares de mensagens em inglês e português, com os bytes dos controles em hexadecimal. Guarde esse arquivo no seu ambiente local.
 
-Python 3.10+; `python -m pip install -r tools/requirements.txt` (or use locally installed `zstd` for the offline decoder). Do not run historical scripts against your only copy. Some invoke Codex and consume usage. No credentials, source dumps, caches or executable game files are included.
+`validar_e_exportar.py` compares the patch files against the `USen` directory from your extracted RomFS. The optional `--jsonl` argument exports paired English and Portuguese entries, including raw control bytes in hexadecimal. Keep this file in your local workspace.
 
-Exemplos / Examples (run from repository root):
+Com Python 3.10 ou superior, execute a partir da raiz do repositório. With Python 3.10 or newer, run from the repository root.
 
 ```sh
-python tools/validar_e_exportar.py --zip /path/to/translation.zip --english /path/to/local/USen
-python tools/validar_e_exportar.py --zip /path/to/translation.zip --english /path/to/local/USen --jsonl local_pairs.jsonl
+python -m pip install -r tools/requirements.txt
+python tools/validar_e_exportar.py --zip path/to/translation.zip --english path/to/USen
+python tools/validar_e_exportar.py --zip path/to/translation.zip --english path/to/USen --jsonl local_pairs.jsonl
 ```
 
-O JSONL inclui textos e bytes do jogo: mantenha-o local, não publique o corpus. / The JSONL contains game text and bytes: keep it local, do not publish the corpus.
+O validador usa o módulo MSBT/Zstandard de `fe_gender_patcher.py`, que importa `trava_terminologia_v21.py`. Use os testes no jogo para avaliar a renderização e o comportamento dos controles. / The validator uses the MSBT/Zstandard routines in `fe_gender_patcher.py`, which imports `trava_terminologia_v21.py`. Check rendering and control behavior in the game. [Validação técnica / Technical validation](../docs/revisao/validacao-tecnica.md)
 
-A validação offline não verifica qualidade semântica, todos os controles dinâmicos ou funcionamento no jogo. / Offline validation does not establish semantic quality, every dynamic control behavior or in-game operation.
+## Scripts históricos / Historical scripts
+
+O patcher de gênero experimental está em `fe_gender_patcher.py`. O CLI espera a estrutura histórica `FEFW/saida/romfs/Msg/USen` em seu ZIP de entrada. / The experimental gender patcher is in `fe_gender_patcher.py`. Its CLI expects the historical `FEFW/saida/romfs/Msg/USen` layout in the input ZIP.
+
+A pasta [historico](historico/) contém o revisor do BAT22, a trava terminológica v22 e o antigo validador de ZIP. Para rodar o revisor, prepare uma cópia de trabalho com os dados locais e os nomes de arquivo esperados pelo script. A tabela indica onde encontrar cada material. / The [historico](historico/) folder holds the BAT22 reviewer, v22 terminology rules, and the previous ZIP validator. To run the reviewer, prepare a working copy with local data and the expected file names.
+
+| Arquivo esperado / Expected name | Material no repositório / Repository file |
+| --- | --- |
+| `PROMPT_CRIVO_CANONICO.txt` | [crivo-1.txt](../revisao/prompts/crivo-1.txt) |
+| `PROMPT_CRIVO_CANONICO_2_0.txt` | [crivo-2.txt](../revisao/prompts/crivo-2.txt) |
+| `GLOSSARIO.txt` | [glossario.txt](../revisao/terminologia/glossario.txt) |
+| `DOMINIOS_AUTORIZADOS.txt` | [dominios-autorizados.txt](../revisao/fontes/dominios-autorizados.txt) |
+
+Os guias originais descrevem os pacotes BAT da época. / The original guides describe the BAT packages in use at the time. [BAT19](historico/guias/bat-19.md) · [BAT22](historico/guias/bat-22.md) · [Domínios e crivos](historico/guias/dominios-e-crivos.txt)

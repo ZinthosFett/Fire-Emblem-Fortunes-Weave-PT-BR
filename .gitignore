@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.tmp
+*.jsonl
+
+# Pacotes de lançamento, arquivos do jogo e resultados locais
+*.zip
+*.msbt.zst
+*.nsp
+*.xci
+*.keys
+ingles/
+Original/
+ptbr/
+saida/
+relatorios/
+backups/
+CRIVO5_2_RESULTADOS/

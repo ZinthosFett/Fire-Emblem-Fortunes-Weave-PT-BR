@@ -27,7 +27,7 @@ A metodologia é cumulativa: cada crivo acrescenta verificações sem invalidar 
 
 ### Proveniência e limites
 
-Os prompts 1 e 2, glossário, catálogo de travas e política de fontes foram preservados na pasta `review/`. As etapas posteriores são descritas a partir dos registros históricos e das auditorias; não são uma reprodução integral dos prompts originais 3–5.2. A análise por IA é falível. Os 1.934 deltas (737 + 568 + 629) são acumulados, não IDs únicos. Os relatórios históricos anteriores não comprovam que todas as 64.377 entradas foram individualmente avaliadas pelo CRIVO 5. O pacote selecionado é o CRIVO 4 original, não a versão de trabalho 5.2.
+O acervo reúne os prompts originais dos CRIVOS 1 e 2, o glossário, o catálogo de travas e a política de fontes. Os registros históricos e as auditorias serviram de base para descrever as etapas posteriores. Os CRIVOS 1–4 somaram 39 lotes e 1.934 alterações acumuladas, com possíveis revisões do mesmo ID em etapas diferentes. A amostra semântica documentada do CRIVO 5 cobre 199 entradas. A RC1 usa a base consolidada do CRIVO 4. [Materiais de revisão](../../revisao/README.md) · [Limitações da RC1](../versoes/v1.0.0-rc.1/limitacoes.md)
 
 ## English
 
@@ -53,4 +53,4 @@ The cumulative methodology adds layers of verification while retaining prior val
 7. Preserve MSBT non-text sections, labels, message order, controls, dynamic arguments and glyphs. Rebuild TXT2 safely and use Zstandard level 19 with explicit decompressed size and no checksum. Validate all unaffected messages and round-trip results. Never write diagnostic values as literal replacements.
 8. Use adaptive scene-aware batches and checkpoints. Only valid individual decisions count as coverage, not contextual messages or automated screening. Test rendering, dynamic controls and compatibility in-game.
 
-Original Portuguese prompts 1–2 and terminology materials are archived in `review/`; later stage summaries are reconstructions from historical reports, not verbatim missing prompts. AI-assisted evaluation is fallible. The 1,934 historical changes are cumulative, not distinct IDs. The selected release is the unchanged CRIVO 4 base, not the partial 5.2 working copy.
+The archive contains the original Portuguese prompts for Reviews 1–2, the glossary, the terminology rules, and the source policy. Later stages are described using historical records and audits. Reviews 1–4 covered 39 batches and recorded 1,934 cumulative changes, which can include repeated edits to the same ID. The documented semantic sample for Review 5 covers 199 entries. RC1 uses the consolidated Review 4 base. [Review materials](../../revisao/README.md) · [RC1 limitations](../versoes/v1.0.0-rc.1/limitacoes.md)
