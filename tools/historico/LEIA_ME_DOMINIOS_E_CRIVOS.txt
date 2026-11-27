@@ -1,0 +1,68 @@
+ATUALIZAÇÃO: CONTROLE DE DOMÍNIOS + CRIVO CANÔNICO E CRIVO CANÔNICO 2.0
+
+SUBSTITUA revisar_codex.py e copie DOMINIOS_AUTORIZADOS.txt em C:\FEFW.
+MANTENHA as pastas ingles, ptbr, saida e relatorios; não apague seus checkpoints.
+
+VERIFICAÇÃO DOS PROMPTS:
+O Python carrega PROMPT_CRIVO_CANONICO.txt e PROMPT_CRIVO_CANONICO_2_0.txt inteiros em cada bloco, mais o GLOSSARIO.txt.
+O programa encerra se um estiver ausente/incompleto.
+
+PESQUISA DESLIGADA POR PADRÃO:
+  py revisar_codex.py --arquivo "0_ISM_c03.msbt.zst" --modelo gpt-6-sol
+Configuração enviada ao Codex: web_search="disabled", inclusive para busca em cache.
+
+PESQUISA RESTRITA:
+  py revisar_codex.py --arquivo "0_ISM_c03.msbt.zst" --modelo gpt-6-sol --pesquisa-web
+Apenas os domínios do arquivo DOMINIOS_AUTORIZADOS.txt são permitidos na ferramenta de pesquisa do Codex.
+O script passa: web_search="live" e tools.web_search.allowed_domains=[...].
+A pesquisa não é obrigatória: o prompt pede consulta somente em dúvida canônica relevante.
+
+NÍVEL DE RACIOCÍNIO:
+  --raciocinio high (padrão)
+  --raciocinio medium (economiza processamento, quando aceito pelo modelo)
+O parâmetro é enviado como model_reasoning_effort no Codex CLI.
+
+IMPORTANTE:
+O filtro de domínios se aplica à ferramenta de pesquisa Web do Codex, NÃO a conectores/MCPs ou a comandos de shell com internet permitida.
+O processo já usa --sandbox read-only e prompt que proíbe executar ferramentas de edição, mas não garante isolamento de qualquer extensão externa instalada.
+As referências canônicas vêm dos dados originais, glossário ou consulta autorizada; se insuficientes, PENDENTE.
+O cache/checkpoint inclui a política de fontes e nível de raciocínio: alterar a configuração pode causar revisão novamente de blocos anteriores, por segurança.
+O modelo deve ser válido na sua instalação do Codex; este pacote não testa autenticação em sua conta.
+
+CONFIGURAÇÕES OFICIAIS:
+https://learn.chatgpt.com/docs/config-file/config-reference
+https://learn.chatgpt.com/docs/cli/reference
+
+BAT 05: todos os 522 sem web, com retomada.
+BAT 06: teste real de 1 arquivo com web restrita.
+BAT 07: todos os 522 com web restrita, com retomada.
+NÃO execute o BAT 05 e o BAT 07 ao mesmo tempo.
+
+
+ATUALIZAÇÃO — OITO FONTES RECONHECIDAS PARA FIRE EMBLEM: FORTUNE'S WEAVE
+
+Arquivos novos/substituídos:
+- DOMINIOS_AUTORIZADOS.txt — contém 8 domínios selecionados.
+- PROMPT_CRIVO_CANONICO_2_0.txt — acrescenta prioridades, evidência e regras de pesquisa.
+- revisar_codex.py — recusa mais de 10 domínios autorizados.
+
+Para instalar: copie os 3 arquivos sobre C:\FEFW. Não apague ingles, ptbr, saida ou relatorios.
+
+Execute o BAT 06 para testar UM arquivo com pesquisa limitada.
+Depois, somente se funcionar com uma chamada real na sua instalação, execute o BAT 07 para os 522 arquivos.
+
+Os dois CRIVOs continuam obrigatórios em TODAS as chamadas. A pesquisa é opcional por frase, mas a ferramenta fica disponível com BAT 06 ou BAT 07.
+
+Prioridades e finalidade:
+  1) nintendo.com — material oficial EN/PT-BR
+  2) fireemblemwiki.org — wiki independente comunitária de referência
+  3) serenesforest.net — enciclopédia/arquivos históricos, comunidade veterana
+  4) fireemblem.fandom.com — wiki alternativa (contrastar quando há conflitos)
+  5) fe.mtwildwood.net — dados específicos de Fortune's Weave
+  6) fire-emblem-fortunes-weave.turam.dev — enciclopédia de Fortune's Weave, não oficial
+  7) nintendoblast.com.br — terminologia, análise e estilo PT-BR
+  8) romhacking.net.br — comunidade brasileira de tradução e adaptação
+
+IMPORTANTE: este script utiliza o filtro da ferramenta de busca do Codex; não é firewall nem bloqueio geral de rede. Não é possível confirmar a aplicação efetiva do filtro sem testar o Codex autenticado. Se houver erro de configuração web, pare e envie o log, não remova o filtro.
+
+Alterar prompts/domínios altera a chave de cache do programa; blocos anteriores podem ser novamente analisados. Checkpoints de resultados válidos não são apagados por esta atualização.

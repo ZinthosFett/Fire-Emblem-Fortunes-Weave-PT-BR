@@ -1,0 +1,19 @@
+Glossário inicial de decisões acordadas — ajustar manualmente à medida que revisar.
+Answerer = Answerer (reliquia/nome de arma; NÃO 'Respondente').
+Answerer's Cry = Grito do Answerer (habilidade conforme menu).
+Obsidian = Obsidian (instrumento próprio de Leda).
+Moonstone = Moonstone (nome de instrumento/arma conforme referente).
+Dark Moonstone = Dark Moonstone (nome composto próprio).
+Corundum = Corundum (epíteto/nome próprio, não 'Corindo').
+Mikaela Redblade = Mikaela Redblade (epíteto próprio, não 'Lâmina Rubra').
+Arc / Supreme Arc = Arc / Supreme Arc (artefatos específicos, não 'Arca').
+Rains of Palma = Rains of Palma (grupo próprio, não 'Chuvas de Palma').
+Ribeira Winds = Ribeira Winds (nome de clã/equipe).
+Windstorm = Windstorm quando for apelido próprio de Castor ou habilidade; 'vendaval' é válido no sentido comum.
+Salamander = Salamander quando for nome de arma; 'salamandra' somente para animal/criatura genérica.
+Kalla's Bow = Arco de Kalla (arma traduzida de forma consistente).
+Bloodletting = Sangria (arte de combate da interface).
+Thoron Gauntlet = Manopla Thoron.
+Smyrnos's Channels = Smyrnos's Channels (equipamento de nome próprio).
+Em português, use 'parálogo', nunca 'paralogo'.
+Evite reescrever nomes de personagens, facções ou títulos próprios sem evidência.

@@ -1,0 +1,9 @@
+# Validação técnica / Technical validation
+
+Nesta organização de publicação, os 522 MSBT.ZST foram comparados com os originais locais: descompactação, tamanho explícito Zstandard, ausência de checksum no frame, LBL1, contagens TXT2 e igualdade das seções não textuais. O total foi 81.102 mensagens. A nova embalagem ZIP passou em CRC e os 522 membros de tradução são byte a byte idênticos à base consolidada. O manifesto por arquivo está em `release/MANIFESTO_SHA256.json`; o hash do novo ZIP está em `release/SHA256SUMS.txt`.
+
+O novo utilitário `tools/validar_e_exportar.py` foi testado nos 522 arquivos e sua exportação JSONL em um arquivo. As ferramentas históricas foram arquivadas como referência, não certificadas novamente. A auditoria anterior registrou 16.725 entradas sem conteúdo linguístico idênticas e cinco pendências de ordem de controles. Não houve teste dentro do jogo nesta preparação. O nível histórico de compactação é 19; não é possível deduzi-lo do frame existente. Nenhum frame foi recomprimido nesta embalagem.
+
+All 522 compressed MSBT files were compared against matching local English resources for full decompression, explicit Zstandard size, no frame checksum, LBL1 labels, TXT2 counts and identical non-text sections. Total: 81,102 messages. The new ZIP passed CRC and all 522 translation members are byte-identical to the consolidated source. File manifest and release hash are in `release/`.
+
+The new offline validator was tested against all 522 files and its JSONL export against one file. Historical tools are included for reference, not newly certified. The earlier audit reported 16,725 byte-identical non-linguistic entries and five pending control-order runtime tests. No in-game test was performed during packaging. Historical compression setting is level 19; it cannot be inferred from an existing frame. No MSBT frame was recompressed.

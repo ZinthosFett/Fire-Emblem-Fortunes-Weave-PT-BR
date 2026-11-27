@@ -1,0 +1,2626 @@
+{
+  "base": "CRIVO4_CONSOLIDADO_FINAL",
+  "base_zip_sha256": "3451529d7b52742250e73a8afc5d82c2b2955356d99e6fb5c633a0e50be150a9",
+  "files": [
+    {
+      "path": "romfs/Msg/USen/0_ISM_Battle.msbt.zst",
+      "sha256": "dfcda3384435faa651ae3ac6ccdbfded99a3240bc1820079910698b322df3667",
+      "entries": 175
+    },
+    {
+      "path": "romfs/Msg/USen/0_ISM_c01.msbt.zst",
+      "sha256": "81fb6a58d1f5c9db1b88f4f1739f259f0edd02ecbd64673307c8fd2f63bf0958",
+      "entries": 164
+    },
+    {
+      "path": "romfs/Msg/USen/0_ISM_c02.msbt.zst",
+      "sha256": "b1526ca18f16ee3cabae8748e501e76c3f834e5bbbbe04b9d824f486fa27c11e",
+      "entries": 117
+    },
+    {
+      "path": "romfs/Msg/USen/0_ISM_c03.msbt.zst",
+      "sha256": "ad11d5f50d68e9cd923f7db275b84286585ccb1c7d96e572ac605153df360dbe",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/1_ANH_c07.msbt.zst",
+      "sha256": "2f24a49eac4417a349e322f46685a7ec63cb277b8779537ce079872d9227d88c",
+      "entries": 105
+    },
+    {
+      "path": "romfs/Msg/USen/1_BEL_Battle.msbt.zst",
+      "sha256": "37e335aaddc3ce1f82e26a9f665234b39774706282c057176021bba46811a863",
+      "entries": 1133
+    },
+    {
+      "path": "romfs/Msg/USen/1_BEL_c01.msbt.zst",
+      "sha256": "ed7c2d81cd8929775dd7a6701ca34f54cbd9f87212e5a77656daaf995bab4177",
+      "entries": 280
+    },
+    {
+      "path": "romfs/Msg/USen/1_BEL_c07.msbt.zst",
+      "sha256": "0b52b826804ef51b423a4d12b74778a1289dd4e27af66064f14f96a490a044f6",
+      "entries": 144
+    },
+    {
+      "path": "romfs/Msg/USen/1_BEL_c09.msbt.zst",
+      "sha256": "d086c20f6342affdab06c8aa5e9782ceaab5f7a0de19f45aa06bca28102ca07a",
+      "entries": 229
+    },
+    {
+      "path": "romfs/Msg/USen/1_BEL_c10.msbt.zst",
+      "sha256": "e10a525ae58d8e6604e523ab08bfe6f8af913172ec24c32591fc800cc76ecba4",
+      "entries": 238
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_Battle.msbt.zst",
+      "sha256": "f8a7a86a13f061e0d5572deeea8b56f0ea89c2f5a4ddc10d122ce72c01067f32",
+      "entries": 487
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c01.msbt.zst",
+      "sha256": "94d15b435aaa1a73fe3f2a8580df5a68e8cb3f59b4d8b4d7ab0d876cb6c5d2c2",
+      "entries": 109
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c02.msbt.zst",
+      "sha256": "dc479a8c87221115272766eebbc480c23404c1c39433ebc07db1c26dd149fd6b",
+      "entries": 186
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c03.msbt.zst",
+      "sha256": "d6721492c80cb8df8119d8130a0c0dfc7ba5f361d9acaa408526612db02a02b8",
+      "entries": 176
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c04.msbt.zst",
+      "sha256": "289d8e874f13821521659d8b4ba2b5dff3f373ec3c72b99ad39c3193cbd684b9",
+      "entries": 331
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c05.msbt.zst",
+      "sha256": "51975cf18d1da084f780b386dfa1d7c24a91e439984f0ec7e8e792aa3c677635",
+      "entries": 234
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c06.msbt.zst",
+      "sha256": "89ffebceee1b6d0f20e32b5010c5fe7dccbbdba65ac31ae8f06266480cdd2f68",
+      "entries": 284
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c07.msbt.zst",
+      "sha256": "529d30b8eda9bd2db39fda9084cc52db593567dfc1a2debda9eebeaf34c736eb",
+      "entries": 224
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c08.msbt.zst",
+      "sha256": "035fc35bdb9ca36632f89e5c057df217b3858800c3f1248dd6e962a0b670d494",
+      "entries": 194
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c09.msbt.zst",
+      "sha256": "1cd912a0b36f4fc14e827a67d5ab471fcecad59fbd7b752bf3e0060281f5f7ea",
+      "entries": 204
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c10.msbt.zst",
+      "sha256": "0a48433bce3532578af6ee14d76740d265e63bbc278bb219f8f91ec64746bf53",
+      "entries": 160
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c11.msbt.zst",
+      "sha256": "9d090c5b5298b04a170e924956200aa7a71cdb14213ba5539f9df4886fe8d73b",
+      "entries": 175
+    },
+    {
+      "path": "romfs/Msg/USen/1_DIT_c12.msbt.zst",
+      "sha256": "9e7d5fc5e75342f77e5a4e784ec496d269722f8b1cc95c303f0dbe1f51100d5b",
+      "entries": 157
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_Battle.msbt.zst",
+      "sha256": "ca1694cc4938f9cc550eaf6ddecf2c9c96f92903701e96ca0af00f35985457c8",
+      "entries": 590
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c01.msbt.zst",
+      "sha256": "9469d98224f78baa7448cc83ea790ae2f694bf117de67e3dfe12e611995b5874",
+      "entries": 194
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c02.msbt.zst",
+      "sha256": "dc4f5082b3cd69cd7fe8f8015c66b6ecc5eead2d8a2a458aeb144318ce933fd8",
+      "entries": 239
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c03.msbt.zst",
+      "sha256": "3acf1e1963322a7898406b0c2e7c5ff8b1451d0ae1a28b5d3442f9e97fe44e9d",
+      "entries": 181
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c04.msbt.zst",
+      "sha256": "2d233fa6c418992d806ff3d79d14ff384ab4c4f9028d1a72fb87d65bf6d0998c",
+      "entries": 334
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c05.msbt.zst",
+      "sha256": "d1737bf432642ae0f0cf06430ebd22f5cddee4914574dded7686d3911028fa8b",
+      "entries": 228
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c06.msbt.zst",
+      "sha256": "eff9cf964a1a6efcae98c01f61dc97e281e9264a19fcde23d69308920ad09f9c",
+      "entries": 270
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c07.msbt.zst",
+      "sha256": "ac2068cbbf29456da6325ee98b5e85ed3bc8fe8fd91598d4d968f5fe503e855a",
+      "entries": 177
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c08.msbt.zst",
+      "sha256": "6922c2a6508c523f0b2e687d94d3869c683aca343378baf949fe18a93a2717cc",
+      "entries": 189
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c09.msbt.zst",
+      "sha256": "aeeff9a6a0ffd4b821a47b2d3bf687282453a5d5fb6c45d3c2a46d4aa5c6f717",
+      "entries": 201
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c10.msbt.zst",
+      "sha256": "8d7f40c05586aed6f8c409009a6e3c190a7609ec6c793cccd2ca3a7f43b309ec",
+      "entries": 128
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c11.msbt.zst",
+      "sha256": "0b440d9dfcc03f230931f6674d94effcaf40cb35db5f56a247b7e0889a45421f",
+      "entries": 222
+    },
+    {
+      "path": "romfs/Msg/USen/1_KAI_c12.msbt.zst",
+      "sha256": "ae4e6b382f143a448f5cfcb7aaec2d86f3709213fd77bc427f0eeaed65358dc1",
+      "entries": 252
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_Battle.msbt.zst",
+      "sha256": "750792d8171d4b7f4f12beda698803f21c96be23099d2cb1e8a335f3ae28b8d4",
+      "entries": 488
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c01.msbt.zst",
+      "sha256": "6a0e27bcf4ed5b679c8c22332a56a5b94105251613efa1d9bf93608077780e7a",
+      "entries": 181
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c02.msbt.zst",
+      "sha256": "bb66a43439484f41ba2612d2be772634b9aaa47e47338789944561e68b79fe24",
+      "entries": 229
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c03.msbt.zst",
+      "sha256": "f26692c12796658c2009309de144fe67e5ab9ced566183ce04642c403aaf83e7",
+      "entries": 322
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c04.msbt.zst",
+      "sha256": "ca2643bd89a476afb59a9500e6d28c101b1b8fa9bccfc1b024a751154bf73499",
+      "entries": 336
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c05.msbt.zst",
+      "sha256": "ff048a16e0cfcc2727c30fe2d80729ce0e9c304ccc2719c595c0a706c34d894a",
+      "entries": 276
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c06.msbt.zst",
+      "sha256": "fc4a152b085071592eec2a00a6d5b22cae9a1a2272e40620f0cc186b9f12b502",
+      "entries": 121
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c07.msbt.zst",
+      "sha256": "93e699b24a5e27e3f9cac385f408477bf9acf7a545d473d0c56c1ca303bb7e17",
+      "entries": 286
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c08.msbt.zst",
+      "sha256": "bd9a615f6a8318b46774d79ac3e84ffd6ebfa730848a728e00ca637ef4ea82a0",
+      "entries": 285
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c09.msbt.zst",
+      "sha256": "e46071ece3883e149a607a73a7219d8171bf6f0602b253eb98c2f7a6388606b3",
+      "entries": 262
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c10.msbt.zst",
+      "sha256": "db7c5964534c94cd0f0608ea13900af8d7acdf1fbb3939e70fde7a946fe82bb1",
+      "entries": 136
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c11.msbt.zst",
+      "sha256": "8e40f8abfa41b10d606b3608726a52cc103a108250a851a31cfdc0809d800cb3",
+      "entries": 238
+    },
+    {
+      "path": "romfs/Msg/USen/1_LED_c12.msbt.zst",
+      "sha256": "96de0b13036c9ff28e5957cc8b18699f786ce69e1f4381d4c8cd87cab2640daf",
+      "entries": 265
+    },
+    {
+      "path": "romfs/Msg/USen/1_ORH_Battle.msbt.zst",
+      "sha256": "52fde16ea0d67dc20145cded936cc4af5028ba1482723809d204a42a619c0f52",
+      "entries": 358
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_Battle.msbt.zst",
+      "sha256": "674ced236a58dcbd6e480015551598988c3dbe04b51d022cfc1c2eaad867f963",
+      "entries": 508
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c01.msbt.zst",
+      "sha256": "9babbf2717411c6982cd0af68f9d6a88f0606407939381f278c27e5d2444e65e",
+      "entries": 201
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c02.msbt.zst",
+      "sha256": "72af2ea9157b85bd51ed97c1a4329cc9734e011036c747a57550dc03a4b1d92a",
+      "entries": 187
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c03.msbt.zst",
+      "sha256": "127db8d4fefe29134e87fd484c94f6dd2e31028c0f38ba38f69fa02eebdd85d5",
+      "entries": 298
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c04.msbt.zst",
+      "sha256": "00d6ea410a63722cd3e1c8f42b3f8d0aec066e4eb9c2d512ecc6216f43c0c5e2",
+      "entries": 87
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c05.msbt.zst",
+      "sha256": "9d4aa6877adcc2cecf9ec4f428d0546e63485d5cd6a8d508a27f09501f318e18",
+      "entries": 217
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c06.msbt.zst",
+      "sha256": "4d0e64bcdc5dbcb488e8837225e22c4b06dea1013d79e10d968bf88677cb7bd8",
+      "entries": 267
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c07.msbt.zst",
+      "sha256": "dd9885630d04f7a798dd0b8d0cb2b8e24134e8ad46d6c295db3498294015a780",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c08.msbt.zst",
+      "sha256": "ae002132c011590c02be67a4f9f1d13bdb3379ad5c765af604e0ecd6980088bb",
+      "entries": 134
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c09.msbt.zst",
+      "sha256": "641f5010a55e3d1c4c71dd97f2c1a7060b42301958e424434155a940425b88cf",
+      "entries": 162
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c10.msbt.zst",
+      "sha256": "22690592dc02bbeae3199d3977ef19d4753946115ab229b2a4f4736e0c4a77d3",
+      "entries": 209
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c11.msbt.zst",
+      "sha256": "323e6074df44e27ce87b1e1858c420443a04b4627b813e1fd94444c0dd5457a5",
+      "entries": 190
+    },
+    {
+      "path": "romfs/Msg/USen/1_SEO_c12.msbt.zst",
+      "sha256": "3b27df18dad33e34e49681ecd0fa1582d806c3e2391ed5c42bc1f3e88e6bb000",
+      "entries": 264
+    },
+    {
+      "path": "romfs/Msg/USen/1_TAL_Battle.msbt.zst",
+      "sha256": "548c75242f314e8540c9c0ff04e3521c46f35b298cecb3e1469701ca3e1b6961",
+      "entries": 534
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_Battle.msbt.zst",
+      "sha256": "fb05016ae35586d7124517e2551162fd99e26722973a41d4e404a7625aaeaa33",
+      "entries": 270
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_Digest.msbt.zst",
+      "sha256": "be0ade6a891b01ce6ac464274fc83b27f800c8f9cbe918297d172e73b9a26fc9",
+      "entries": 70
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c01.msbt.zst",
+      "sha256": "bb71524785533569f83cc74b7aebac35c6aa2828c20ae70479313daaf1b0eb72",
+      "entries": 613
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c02.msbt.zst",
+      "sha256": "3439f2c14d4a71489d22b31efc96f94e5917df05700970d57420834de0088730",
+      "entries": 420
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c03.msbt.zst",
+      "sha256": "69b86f7272aee933de61ef1c7aac920bb1a9a2e9b0ea26a1d5ad8b79c89b25d2",
+      "entries": 297
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c04.msbt.zst",
+      "sha256": "40426e74dae32448c920a75d931f1681b83820c14d00716d9ed756641c7fef0e",
+      "entries": 277
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c05.msbt.zst",
+      "sha256": "934ce515edc919a99a57eb6f6cc67f4f8f868aa6a532ade73f0d9e4d31631d4d",
+      "entries": 173
+    },
+    {
+      "path": "romfs/Msg/USen/2_XXX_c06.msbt.zst",
+      "sha256": "b17c61164e27a15de861960d2a323af12dbba5397ad2cc2a55a96bb1e2b39370",
+      "entries": 482
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_Battle.msbt.zst",
+      "sha256": "7f9b3e46c5ff90da45c40ad4d81ee11bc19cb63f61ffe587f175f6464cb96595",
+      "entries": 605
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c01.msbt.zst",
+      "sha256": "658b377d6fa06398ad07c7c7c5bc0925e27088bb1b4e5ad41ef602ecca2a7075",
+      "entries": 264
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c02.msbt.zst",
+      "sha256": "80a43c1a07deb651148bce9d7792b1372164fd59980f5213c73dd7c40dffa37f",
+      "entries": 625
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c03.msbt.zst",
+      "sha256": "884c46742dbd029f8221c05a188418c158215c36293c382c3126d489c63ef89b",
+      "entries": 426
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c04.msbt.zst",
+      "sha256": "38af561b0581a017661b0fb12a70d13adbcf12b9d552d4a7a134096f28736002",
+      "entries": 484
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c05.msbt.zst",
+      "sha256": "29995267288ccf2322574c8f628b150d80e9cb1e7e32834ade856e6451c6f5db",
+      "entries": 676
+    },
+    {
+      "path": "romfs/Msg/USen/3_ISM_c06.msbt.zst",
+      "sha256": "3245f6fee26cdebeb180c0f5581379eb425739aca95ee5e6a3578e5ee8928030",
+      "entries": 597
+    },
+    {
+      "path": "romfs/Msg/USen/Achievement.msbt.zst",
+      "sha256": "fdf670243e8f5bd0408353e383e0ac07dc96257e491272187b7da881ae7f8188",
+      "entries": 148
+    },
+    {
+      "path": "romfs/Msg/USen/Advice.msbt.zst",
+      "sha256": "db98f2da9608416338e921c18805e6d93aa6b3953d4bcd336b44d1ceeee8e4ea",
+      "entries": 102
+    },
+    {
+      "path": "romfs/Msg/USen/Arena_Train.msbt.zst",
+      "sha256": "f17ca8b156d5210201f8e28683799e3a66c51bd767231ce46c697c8de0eeef78",
+      "entries": 494
+    },
+    {
+      "path": "romfs/Msg/USen/Article.msbt.zst",
+      "sha256": "a57fe27bbf0932260e391092abdc7648990a4150e459ec116f7023518c2f218e",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/Audience.msbt.zst",
+      "sha256": "116a035a4362c8f30cc858d4d003f63f348611e19b374e606f3cdd78b2d05253",
+      "entries": 186
+    },
+    {
+      "path": "romfs/Msg/USen/BattleTitle.msbt.zst",
+      "sha256": "b1d165072b335bc75f296c54b6ac9be49ad623d35431804c614a3d99d059d1b3",
+      "entries": 151
+    },
+    {
+      "path": "romfs/Msg/USen/Bird.msbt.zst",
+      "sha256": "808d7925b295624f589e062282ddb2812d54ddad13bae4ffd3efd2b2c074c9d6",
+      "entries": 835
+    },
+    {
+      "path": "romfs/Msg/USen/Chapter.msbt.zst",
+      "sha256": "37a94b816c4e99489fce339ac0049c28710c50a36e0279f0cd0df2928e103209",
+      "entries": 150
+    },
+    {
+      "path": "romfs/Msg/USen/Clan.msbt.zst",
+      "sha256": "c108d08076ee41f48bc82d8e7680c7526deb9e9c45725682c748fc6745f3ad41",
+      "entries": 127
+    },
+    {
+      "path": "romfs/Msg/USen/Classchange.msbt.zst",
+      "sha256": "f9106c549c006d8fdfc00706612143ab44a376af4b5ad1c0d418ac57c5cf84ad",
+      "entries": 245
+    },
+    {
+      "path": "romfs/Msg/USen/DateTime.msbt.zst",
+      "sha256": "15ca8d66f53ba701eebf9e0884c76d939b810c44a949628d9429e80294e4d594",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/Die.msbt.zst",
+      "sha256": "23b6e45b9078291b3db5150ab50b1b7dae4475400c0ea84e1634494f1b546ed8",
+      "entries": 962
+    },
+    {
+      "path": "romfs/Msg/USen/Divination.msbt.zst",
+      "sha256": "0d81a06c7d413d9ed1dda30c576989a6802e7c5706f1097a82fa8bd5f6c137d5",
+      "entries": 257
+    },
+    {
+      "path": "romfs/Msg/USen/Ending.msbt.zst",
+      "sha256": "37ce28e6b57c7fbdeb3259e835a324f19cb64c563818adc0579adb67d9970f75",
+      "entries": 279
+    },
+    {
+      "path": "romfs/Msg/USen/GiftReaction.msbt.zst",
+      "sha256": "737d498062df337467eab38d95c1ad29c6da0e2de8fbd94c3e8116e16cee9f2d",
+      "entries": 744
+    },
+    {
+      "path": "romfs/Msg/USen/Gmap_CaptureAnimal.msbt.zst",
+      "sha256": "35bc1fb55a78b8dcc4664f36b7ff8fb08ed57939cfd44302df695af5a326b494",
+      "entries": 80
+    },
+    {
+      "path": "romfs/Msg/USen/Gmap_Explore.msbt.zst",
+      "sha256": "0b8082ccf02b845e7e9ea39dffb4849f6e796a720f4f1d68e1cc65a113075c5a",
+      "entries": 222
+    },
+    {
+      "path": "romfs/Msg/USen/Gmap_Wait.msbt.zst",
+      "sha256": "563c2c52d13d9b63c28ac24889d9b04aeab1b2a01b9f50fd652ebf4752c31d5b",
+      "entries": 520
+    },
+    {
+      "path": "romfs/Msg/USen/Guide.msbt.zst",
+      "sha256": "cbbff60968638ebd796080d2f81012c053b9b66f2625b9374887aff7cde14114",
+      "entries": 206
+    },
+    {
+      "path": "romfs/Msg/USen/InterruptTalk.msbt.zst",
+      "sha256": "b819d322dda487a5194d32760c51d6cffda3f7294dfbdfbdc07a54cb94e78e86",
+      "entries": 192
+    },
+    {
+      "path": "romfs/Msg/USen/Item.msbt.zst",
+      "sha256": "1c524de2aa62304b5ac9e60ad0f4db967722c873baa8f3592e670165f885fe34",
+      "entries": 2022
+    },
+    {
+      "path": "romfs/Msg/USen/Job.msbt.zst",
+      "sha256": "a7d878b6d0c616b1f48bf9bb42b8de324c88f58471ff316847156422498666cb",
+      "entries": 235
+    },
+    {
+      "path": "romfs/Msg/USen/LG_0_XXX_c02.msbt.zst",
+      "sha256": "11b53efd37d4daa408a9d41eaaf48ae18f1dc179dfa12b7a83d57b7dcc10f9f9",
+      "entries": 36
+    },
+    {
+      "path": "romfs/Msg/USen/LG_0_XXX_c03.msbt.zst",
+      "sha256": "7903e062bef35ee12166ad3bc5eea27969d15baefbca1f71b369daddceacac7e",
+      "entries": 58
+    },
+    {
+      "path": "romfs/Msg/USen/LG_0_XXX_cAssist.msbt.zst",
+      "sha256": "7f24413d9646d1334ba9774a1bb6dfcc4781fc71cd9c9ae2e65fcab3c25b74e6",
+      "entries": 166
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c02.msbt.zst",
+      "sha256": "4f42d957c35196806a82ce77a278fd8081400311376b15da3f1dc1f2a7a4bf1f",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c03.msbt.zst",
+      "sha256": "ecece17081c71e174e57715a68d45a86ce5ad9f26f7519cb602811755b1700a9",
+      "entries": 41
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c04.msbt.zst",
+      "sha256": "5ece2ce15aecb5f1372f174487ec19b6638c082b12a425300425297171a5524e",
+      "entries": 108
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c05.msbt.zst",
+      "sha256": "64172d6825dd6d65a925de9035b012b1635fb2a8a41a8dede8636f6b0dafec45",
+      "entries": 30
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c06.msbt.zst",
+      "sha256": "dfc765256c8f4f93bd54edbcf53e2da16f05e0fbc07cac56f63e5b046d642c9a",
+      "entries": 69
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c07.msbt.zst",
+      "sha256": "571cfa9ec339e857b5ca774b0911890b804c8ec8c0e048b4eb8ab9583f97c62f",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c08.msbt.zst",
+      "sha256": "21eb517ccc73f6c5ffe90a599fe0d19e861ae518028a5a3de43fdd94fb0afd00",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c09.msbt.zst",
+      "sha256": "df6d3416fbbc741140434abb9f2b4cc7c4734f1a2e2f368341fe65347d8ca7ae",
+      "entries": 44
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c10.msbt.zst",
+      "sha256": "14014183affb5997be8a50967dc8dafeb0c7c2b7926c47f0de08ff302828b7e2",
+      "entries": 37
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c11.msbt.zst",
+      "sha256": "ada57be75c59d896645074dc8ff2fc384b5e67d008c921a8d96025015743e1ef",
+      "entries": 47
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_c12.msbt.zst",
+      "sha256": "b2ef367003445e1440486f74d9b9bc3ba0ce0e6da33e1082b02c7ad48bc0df4f",
+      "entries": 43
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1DIT_cAssist.msbt.zst",
+      "sha256": "364540f089e172b29973256fa862d4bc9a5515ab02cbf16d398c718c36d43f9d",
+      "entries": 426
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c01.msbt.zst",
+      "sha256": "45d3a200663d95d1dd974a6e300de6a2bcb9f0d3dec9b82c003239949c1b7b2d",
+      "entries": 37
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c02.msbt.zst",
+      "sha256": "d52ebdeb74a951930bf10a00f0c7c3acd8a46a1caa78587f8595334cbd3b0f52",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c03.msbt.zst",
+      "sha256": "c97ebba381e365c1a593f9b480af0b77dd68397dfd5ce1f73720f681f844158e",
+      "entries": 74
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c04.msbt.zst",
+      "sha256": "c33ac679ee1875f718ae6e6ef728456d2f76628954c5b234ab90ab6c409ba2b4",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c05.msbt.zst",
+      "sha256": "bac26f0c003fa103423997da1f37bb132f8c205aa7f016879334d22c81720dd5",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c06.msbt.zst",
+      "sha256": "4e4f6be6255afa4f98876c0bd3dabd337095ae1ba589ef45b8347b2773d2d2c0",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c07.msbt.zst",
+      "sha256": "1874f1b5124545247f876a73e5931f6c58186fac049ad881738daf3ecd0b31b9",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c08.msbt.zst",
+      "sha256": "763ff20a22c11f057598b2fbb04ecb49632982574c1e48ca1f961038cbac82fd",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c09.msbt.zst",
+      "sha256": "b0d270bf05b380317c50fcc790f410d9ec1a5a2841faf524315b114d92d15f30",
+      "entries": 122
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c10.msbt.zst",
+      "sha256": "c52c1aa9f65ffd37e68e84eebff3aa3f1bbb706575f8c0026226df7c85812876",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c11.msbt.zst",
+      "sha256": "8f4a0d698835f532a26972b5d71ad4b1edbd3dbcfb0fd8dae5147bcf92c4213b",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_c12.msbt.zst",
+      "sha256": "aba388c3106794a8126ccfc52c9ba79debb954366085522d4bab09305c8d436b",
+      "entries": 58
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1KAI_cAssist.msbt.zst",
+      "sha256": "888bea26eaf199b0193aadc6290e17205b42c19ae09bff41daba72484630800a",
+      "entries": 644
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c02.msbt.zst",
+      "sha256": "27a546365010465b54b65ff0e0f3dd06bda29f3ea67ee47b0f9d4162afa46d36",
+      "entries": 82
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c03.msbt.zst",
+      "sha256": "34313862b2dbc2107036345b8217a8d0629ba910aa1ae88bfc5407d9b3947757",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c04.msbt.zst",
+      "sha256": "b72d93b5c5a69a02edeb172ff677bcd8bd1ea68bcd9177534f6901b76e77a2ba",
+      "entries": 93
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c05.msbt.zst",
+      "sha256": "1bc0fbd0e2957fe33c77602ae298091a57fe4bfd790010d368d066773f5173c9",
+      "entries": 29
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c06.msbt.zst",
+      "sha256": "bb46498ca41f9195e28d73e6b9b92d8cc8837e69b6d750ec1a7288e98a6a8446",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c07.msbt.zst",
+      "sha256": "51c902681f2de996996f9e98287194db6b11e49868b64ab706b9d38d0333e472",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c08.msbt.zst",
+      "sha256": "069b8afc76d2ed2e4feb8e30b42f014112c68b282ce603f1b57557f4576483f6",
+      "entries": 76
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c09.msbt.zst",
+      "sha256": "c3245ae25af8ef0365a2b013d8282b1b01321d6ce4f2ec322b2aafcfb265d4b4",
+      "entries": 42
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c10.msbt.zst",
+      "sha256": "d65a086f6f5fe64192b6286b603d13d1e87237f254373ed2c401c534da17266c",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c11.msbt.zst",
+      "sha256": "88aa41bd1b9af9f4b1206ece31c62875c44a656cc9b66f79f46eb3820618de17",
+      "entries": 34
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_c12.msbt.zst",
+      "sha256": "09c01e3bbbcd40a05df9ee89d338cce97b067966d5bea3bac72b8c0d41a233ce",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1LED_cAssist.msbt.zst",
+      "sha256": "5790826d1bc56dddf7d63b2f0e4cf111f479bb9ec308d8574fa295872313d121",
+      "entries": 232
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c01.msbt.zst",
+      "sha256": "4dacc6f26a85fa1e56d7d70aed65852136f701d15f5e04c9fe8fd131243f61c3",
+      "entries": 91
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c03.msbt.zst",
+      "sha256": "b2e2512d73fa1bf394c981e2e3775c7293842cc6cd02bd2c1031fa9d06a76a26",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c04.msbt.zst",
+      "sha256": "23119bb423ee0e9a85e1a11f3b1fe1419b6f3f3fe96365ae197b813eec784a28",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c05.msbt.zst",
+      "sha256": "ef7365d4682015a0902e771d8099b0ee669676aff0aa17efbfe9caa5676172a3",
+      "entries": 28
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c06.msbt.zst",
+      "sha256": "5e3dc1ddd6789049bf79a1afddb13107a5e67b42f0d2a0a5b8889d53e38dc4e4",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c07.msbt.zst",
+      "sha256": "a7604884d87b337896b462f89e95c955140a0556c38e0166ce52b27925bd8c8d",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c08.msbt.zst",
+      "sha256": "62143ab566737d0f8f0743d3abb49df764f35dcb7914391320a129192126b92d",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c09.msbt.zst",
+      "sha256": "ece2dfb500cdc227cb1662814cc7724f7a093c0c7abe7c05016c27782125f137",
+      "entries": 118
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c10.msbt.zst",
+      "sha256": "4fbfdb78438ca1fac17113c4b908a133d7ab10b6f55060f7f56e98cfc20039a3",
+      "entries": 39
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c11.msbt.zst",
+      "sha256": "32251b07036807b3f79e13d53ea817fc6fabc089398dcbf82af72278f650518f",
+      "entries": 28
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_c12.msbt.zst",
+      "sha256": "a334bd53c33e621127d834a26aa3c919f0bc2d847989624bcf85c0a049cb9a29",
+      "entries": 144
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1SEO_cAssist.msbt.zst",
+      "sha256": "8ae396e56d48a3ff9952032115f57fdc39d08b696e8b3f8c8a3bff24ef156972",
+      "entries": 379
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M02.msbt.zst",
+      "sha256": "ab7648558a65f34ba4e6a028682d571a931a55dcfb1856665aa24bd96b34c95e",
+      "entries": 307
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M03.msbt.zst",
+      "sha256": "82055e380296ce8cc3c2fdcff7da2e460bdcc70b5019cbc091f7dd07764f06b5",
+      "entries": 393
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M04.msbt.zst",
+      "sha256": "14aa577483b4b6fb4536b39f894ad2704c420a747662e7901eb817d25a489eff",
+      "entries": 442
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M05.msbt.zst",
+      "sha256": "f5473bece474fd0c270f5d72a72e209b5b140dc10a0d25d9c3969e716fce5ee1",
+      "entries": 465
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M06.msbt.zst",
+      "sha256": "40352bfb01c8593faa491e91c2d5de879521c1a9c0fd27f07320c0571aa097a8",
+      "entries": 464
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M07.msbt.zst",
+      "sha256": "e801ef5f0ca0fd351fd39ab54b9a132afb87e52da91a071aa901f82e9ae8aa43",
+      "entries": 477
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M08.msbt.zst",
+      "sha256": "d331b2b7047e4a7e5a8319bb758d0b34e40ba14fa668f194172da0e158e9f080",
+      "entries": 454
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M09.msbt.zst",
+      "sha256": "4c3c446d94a09ace19f0ac1384e5f7959d279f8b37c54fc69d82bac5aac2b74a",
+      "entries": 449
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M10.msbt.zst",
+      "sha256": "e11a77d7f01bf58d7dda5e20c5cf2f1ff0ac7ad5bb4e5476ec924595188293e0",
+      "entries": 467
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M11.msbt.zst",
+      "sha256": "d5f065117cd37f1493cac48bed90f91a601c3dc7b118a1e864a85289710e5827",
+      "entries": 420
+    },
+    {
+      "path": "romfs/Msg/USen/LG_1_M12.msbt.zst",
+      "sha256": "26bbecfd9f1525aa94d0560b586828869f4d7bb4d9c32c89b99af545ce3eb40e",
+      "entries": 373
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_M01.msbt.zst",
+      "sha256": "6536c37070781845bb396531492eb9d6a0b9b7ff7c05efb97be22be19f1942ff",
+      "entries": 265
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_M02.msbt.zst",
+      "sha256": "82f68eed36679f3781555016543c0259af534c269bb85903a41d0c961f6f2c55",
+      "entries": 255
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_M03.msbt.zst",
+      "sha256": "3a7946d5b389ad1ed2da321e5701b7469743782d5898e219897b8528de3aaa2e",
+      "entries": 285
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_M04.msbt.zst",
+      "sha256": "186acda6e315abf574ca691d807ab1983e76ce851e0470d99805c7fa9db7e394",
+      "entries": 303
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_XXX_c01.msbt.zst",
+      "sha256": "bda5b8c6f9c1d187c4e20eea313fae6a25a87147315c83fb36ac511d0fc94166",
+      "entries": 9
+    },
+    {
+      "path": "romfs/Msg/USen/LG_2_XXX_cAssist.msbt.zst",
+      "sha256": "ce51f38b87f6b0cc8725fae66c38dfa8ede9fbf735fb7bbad46957794c66a539",
+      "entries": 116
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3ISM_c02.msbt.zst",
+      "sha256": "4c50f1c0779078863e924d148a699415853bc78a330a5075adf30208a4c01e8b",
+      "entries": 44
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3ISM_cAssist.msbt.zst",
+      "sha256": "91fb331f147c6659e37f1b70436946594ab10b80a2b769a6aa6a363c881139d2",
+      "entries": 112
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3_M02.msbt.zst",
+      "sha256": "e10b90ccbdf3bd385f28df4b8dd43a0faef61edf570e2e9abe18a3b8847f1bd4",
+      "entries": 427
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3_M03.msbt.zst",
+      "sha256": "0aaf828f1ad792a69b168993beac953a017f4f87a55af847cb9f168bdd09a4d4",
+      "entries": 467
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3_M04.msbt.zst",
+      "sha256": "37b4ced6d2b8c08a935232ec3c94fbcdca57b49c6605dff101018f3b1c523ef5",
+      "entries": 488
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3_M05.msbt.zst",
+      "sha256": "913c498a29c8a44d101083031b51091565840274f891d79d0092150eb19814ff",
+      "entries": 472
+    },
+    {
+      "path": "romfs/Msg/USen/LG_3_M06.msbt.zst",
+      "sha256": "a9ac876eacd38a7e0445115714713971258741eaa1bdad12358f40f6f4ef2649",
+      "entries": 470
+    },
+    {
+      "path": "romfs/Msg/USen/LG_Common.msbt.zst",
+      "sha256": "c0f91213dd1d81e9829b70bb41056b7e15500c690eac6cb4d392d94166d2b7d5",
+      "entries": 128
+    },
+    {
+      "path": "romfs/Msg/USen/LG_Months_Common.msbt.zst",
+      "sha256": "1fc6511a070f754b477cd4597174f31bce10444fac360fd79ee92b1a5ef8ac34",
+      "entries": 247
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Anhatolyah.msbt.zst",
+      "sha256": "2d89990b5844fce7180e005ddfc536e93c538143cc45a27dc5d1d4f8c4617422",
+      "entries": 13
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Beltran.msbt.zst",
+      "sha256": "29f61820cf3019a91c855765b4eefd07b46c0f9007a67ce9a51b2c30a1fd9ccc",
+      "entries": 24
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Ditlih.msbt.zst",
+      "sha256": "5fd8da6686d2fb708ef35af2cc421fd088b3546009ec42a087af26260144c1a3",
+      "entries": 15
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Kai.msbt.zst",
+      "sha256": "240850c1e46997a431561d0d7b3e05f7df71888a3a75e98f77fee60a5f14018b",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Leda.msbt.zst",
+      "sha256": "a35f9a1a04b25d33c1a813c7f7f45a3b5e19d8ebd7acf2ca63ccd61b8c017fec",
+      "entries": 37
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Orhel.msbt.zst",
+      "sha256": "bd0b8d097d66689c1699b9f0fa84f9c7541d508c2117713d6d607cad8d3c074a",
+      "entries": 13
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Seodola.msbt.zst",
+      "sha256": "bdf0b82beb2a5d85ed655b5a4262c7121d3973c9f645a842a278fa007a3e2da0",
+      "entries": 18
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Soleil.msbt.zst",
+      "sha256": "fb7bf6e4239205ed99acc2ee43b272f19a01e9654ce3f28c6950d91aeef1c621",
+      "entries": 23
+    },
+    {
+      "path": "romfs/Msg/USen/LG_SideStory_Talimun.msbt.zst",
+      "sha256": "0acdeeac838a9aed77eeb24ad058a8d7c4c4043d2fc8e59f8b2a4a3663836ef8",
+      "entries": 16
+    },
+    {
+      "path": "romfs/Msg/USen/Legion.msbt.zst",
+      "sha256": "4261fbb14ff902be60048245a10b3a82e6dcc974e87d96c3fdb3e4f5ba402ef7",
+      "entries": 208
+    },
+    {
+      "path": "romfs/Msg/USen/Levelup.msbt.zst",
+      "sha256": "defad19679e3f35a582e828e3c267bd76e1ad92f55db6695d0c91a46fde9fe43",
+      "entries": 721
+    },
+    {
+      "path": "romfs/Msg/USen/Library.msbt.zst",
+      "sha256": "21ba036ecf5d469bf609e6c1e23f7c2407a93b59b115b6595b13b1c6d1091c29",
+      "entries": 125
+    },
+    {
+      "path": "romfs/Msg/USen/LikesDislikes.msbt.zst",
+      "sha256": "28bf628c14474caa3304a67f4e88e4d52533eb85185694b4e102eea98d3c8f6f",
+      "entries": 552
+    },
+    {
+      "path": "romfs/Msg/USen/MV00_00.msbt.zst",
+      "sha256": "a6ae02540bb635681d043475e1c990bd683a5bb14b57c1c12439586ead7c0aeb",
+      "entries": 19
+    },
+    {
+      "path": "romfs/Msg/USen/MV00_02.msbt.zst",
+      "sha256": "b1cf203db13460fd42f62534d5a039642fa5b325bc336f9867adf3d13db1a86d",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/MV00_03.msbt.zst",
+      "sha256": "c119a8420851cfc04ef88b163140e2b078ef975151eb09c9dbf97ac6d6b6df70",
+      "entries": 32
+    },
+    {
+      "path": "romfs/Msg/USen/MV00_04.msbt.zst",
+      "sha256": "48627556953325caa77e5817bd03b9209bf4f57423a6e4483c866ca634f0dc60",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/MV00_05.msbt.zst",
+      "sha256": "625290e8f9c6c5c443d8f75839178ef668486258dde32a11a3d8d16eb1f90ccc",
+      "entries": 4
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_00.msbt.zst",
+      "sha256": "6b0a9ed1636e0901ef16756df8abfc5327078831d5cad4a82d4728b09f7ffca2",
+      "entries": 11
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_01.msbt.zst",
+      "sha256": "12b07b1d5fbfb6ad4a44ef978f9430e25e64e29efaa1a06432c11bdecc307d58",
+      "entries": 16
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_03.msbt.zst",
+      "sha256": "f61c10013f069ff34eb725a4d79ee4b62fe88ac490fccbe4376df686877b29f2",
+      "entries": 27
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_04.msbt.zst",
+      "sha256": "604917fe5a16093d0ab5595dcb9b148bc4200d8a71809a724fd1cbacf7c52330",
+      "entries": 19
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_06.msbt.zst",
+      "sha256": "adbb9787a883b598ca5975cb6bf428272cc801795240d043ac8492919085a2da",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_07.msbt.zst",
+      "sha256": "49114d59606c68e8522ee40a4dc8feb2c7d01c010ec08ac45fae99a2dce25567",
+      "entries": 41
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_08.msbt.zst",
+      "sha256": "bd5381154808de8a503ddede76364fc78081ca3eb217a8abc8c5ec1e1a8ef7f8",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_09.msbt.zst",
+      "sha256": "dd2be6bbe46a82aa4227c2e5e43185a096fd88db1401dba9f719a98ca0c0c54a",
+      "entries": 20
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_11.msbt.zst",
+      "sha256": "ee4378dacc30b50f65b660e6ee3276828ee77b8f7d5e10282f0bb1f526a9db44",
+      "entries": 27
+    },
+    {
+      "path": "romfs/Msg/USen/MV11_13.msbt.zst",
+      "sha256": "fa4b7d199d43f377194e76e2127b9b9e184a1b29379934000a883e7950bea49d",
+      "entries": 34
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_00.msbt.zst",
+      "sha256": "16cf15048b44fcc66adf75392222586afb081f1dd034aed4ea0466dfe94a6c6c",
+      "entries": 34
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_01.msbt.zst",
+      "sha256": "32498c4a9e78ced46ab6cd9942be79cc81f8a44e0fed177ba4513f8ba917264f",
+      "entries": 18
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_02.msbt.zst",
+      "sha256": "7bdfb696882615806a175924a441bba7a5894a438c79d7f50bea9d965d3204f6",
+      "entries": 20
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_03.msbt.zst",
+      "sha256": "6d6949dd1c6696a3623d4c5bab27fc716d82cfdf440d8fc4042c67ff3e53c208",
+      "entries": 14
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_04.msbt.zst",
+      "sha256": "d017278d00513cef17986a93a0172c15d493b7690c05c22f521c58a9dec01efc",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_05.msbt.zst",
+      "sha256": "c1840ff6687422e82c012fe036f8b2b7587d48ae23a82cbe5b0a6b955295b555",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_06.msbt.zst",
+      "sha256": "fac0a675bb15c650040461e165987df4d6aceaea62ebdb17072ede5169a8fc39",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_09.msbt.zst",
+      "sha256": "ad30186af42e6e2446cec5e61d478d2231bdb95b6553a8789ae33a9045e03a36",
+      "entries": 23
+    },
+    {
+      "path": "romfs/Msg/USen/MV12_10.msbt.zst",
+      "sha256": "df4993eed0201a7c643aef85a643b25aab13b45a26663fb0c50a38d28c3043e5",
+      "entries": 36
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_01.msbt.zst",
+      "sha256": "0f108ee4469009fe70c383fd16650268926b148e70ccd3ad9f31ebfe496faa0f",
+      "entries": 24
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_02.msbt.zst",
+      "sha256": "1b7dd383fdfec1458ed9db3a4eb1140c5735b4266706c9c77ef83d356d68049f",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_04.msbt.zst",
+      "sha256": "8418d8f66c7a785efa35e7560efbd169892ec4c9d93f411c0419059b3f1d2ca6",
+      "entries": 14
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_05.msbt.zst",
+      "sha256": "5f7bd77694e00902c030f47d0bb99571994198468274450990bd9f9ac6fdc17b",
+      "entries": 38
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_06.msbt.zst",
+      "sha256": "0114af623ef5f124bdd8ff0a2ec69ee7b8df560f2e15c5e20a2dc91841886ce7",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_08.msbt.zst",
+      "sha256": "2de0f8126b8821f556869924161060756a5caf8b7cb6fcd2d7a8681677397922",
+      "entries": 13
+    },
+    {
+      "path": "romfs/Msg/USen/MV13_09.msbt.zst",
+      "sha256": "2d02c1f8a2ad72bee2a30c558a2ed00ba713d09338a327e23d86952b00207ec3",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_00.msbt.zst",
+      "sha256": "8947832d73fafd6d9bb8cc95f08cfcfa2835407e2c8317b0c2d6dd902fc9718d",
+      "entries": 25
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_01.msbt.zst",
+      "sha256": "462b52eaa3a72343cf340a6e4fdbf2aee829be472c8cf85d8b5643ef1706900f",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_02.msbt.zst",
+      "sha256": "759f21265c1f436e44dd73ebdca5707d1fd244bc09f5e2ef9004eab680f8888b",
+      "entries": 7
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_03.msbt.zst",
+      "sha256": "80886c08e6aa84389070475898a3ba82c7963142dd020f4be5ad79715cd612e9",
+      "entries": 16
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_04.msbt.zst",
+      "sha256": "4d7ef557e64c2bf20021d43657da2374c5b59fd7807ca6ed04cb98133568c45d",
+      "entries": 36
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_05.msbt.zst",
+      "sha256": "2895fa056062f04335a036f138d9db5530435ce5ce902cbc2c6b35df93ee2893",
+      "entries": 24
+    },
+    {
+      "path": "romfs/Msg/USen/MV14_06.msbt.zst",
+      "sha256": "b2ee85b68e01ab230d2e0803411f3a2160235b023956aab6978fbe9d7a2cd3cf",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/MV20_00.msbt.zst",
+      "sha256": "3f666dcaf87c6af25b205dd86bcb223b95163866103e239bbb28f3041aa9e6a0",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/MV20_01.msbt.zst",
+      "sha256": "44ed58c35c6464aaf6f799938743514642f3ab183a7020b4ef1ac850a6ae31f5",
+      "entries": 39
+    },
+    {
+      "path": "romfs/Msg/USen/MV20_03.msbt.zst",
+      "sha256": "b5818202c61b8bab03f7f24cc5fb3f5022bf53f4b5135da89e11a208a511c726",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/MV20_04.msbt.zst",
+      "sha256": "b2c45e935a030b7a62e208749c78ba2c685871b4b4a262ea212b776520d74513",
+      "entries": 20
+    },
+    {
+      "path": "romfs/Msg/USen/MV30_00.msbt.zst",
+      "sha256": "8ba57421b08a0325cce1bbaae498eb584338705b6bfd9180246837f3227b123c",
+      "entries": 15
+    },
+    {
+      "path": "romfs/Msg/USen/MV30_01.msbt.zst",
+      "sha256": "7a31618d553b1bc94508edac1a02d71a1249092351851bfbd0c0cc5a1a2cc8b8",
+      "entries": 23
+    },
+    {
+      "path": "romfs/Msg/USen/MV30_02.msbt.zst",
+      "sha256": "af15cb62118f44150900086dad300f4f49564c7d20dca483fdb31effbeb5aa3d",
+      "entries": 17
+    },
+    {
+      "path": "romfs/Msg/USen/Meal.msbt.zst",
+      "sha256": "74b13aac792aec25ead08dc0966ab860655532ee1a667f7ea1fba1c8621da947",
+      "entries": 494
+    },
+    {
+      "path": "romfs/Msg/USen/Obelisk.msbt.zst",
+      "sha256": "abf0ee12bb952853d628f79b57d4b076c81e9009abfe5a7ba6bc7dd98c0041d3",
+      "entries": 71
+    },
+    {
+      "path": "romfs/Msg/USen/Person.msbt.zst",
+      "sha256": "8357838630d1475647cb0d35024b285d77a3162e9848d7d7761193c371eec7fd",
+      "entries": 589
+    },
+    {
+      "path": "romfs/Msg/USen/Quest.msbt.zst",
+      "sha256": "844b9f36a3e7d0b597700c026d820c82c128e0e4b24cbcbe199125fb91627832",
+      "entries": 954
+    },
+    {
+      "path": "romfs/Msg/USen/Ride.msbt.zst",
+      "sha256": "846524f109ca0516a6b56cf8a6525938b47a7abf05a79bc09b1a6b4b04550eec",
+      "entries": 62
+    },
+    {
+      "path": "romfs/Msg/USen/Roster.msbt.zst",
+      "sha256": "e9348afea56534816a1f7fca0e72e48bafefd9f40905e7e352b71be634c1f638",
+      "entries": 1044
+    },
+    {
+      "path": "romfs/Msg/USen/Rule.msbt.zst",
+      "sha256": "d63ade2aa157d3d339dd4d3307e115dfe502e38099723f6a7b6b39f8eb36f8d8",
+      "entries": 66
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Anh_Dan_CB.msbt.zst",
+      "sha256": "dbc3de6377ea444e42173c3049eb5b10d70a3155718b9a135783941ea436bb2a",
+      "entries": 62
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Anh_Fab_CB.msbt.zst",
+      "sha256": "be9a6a92a689f3baacec786569a28653ce981dd0eef8e83ff077d015166d4756",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Anh_Sci_CB.msbt.zst",
+      "sha256": "41fc6b5a777be93055cdf4d6db170d3690fa723dd2c870de7ef3f966ede918a6",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Anh_Tob_CB.msbt.zst",
+      "sha256": "eea17b357af352999dfb503527a7079830ca0dea6123c1151f1c20a52dd95740",
+      "entries": 63
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Anh_Yan_CB.msbt.zst",
+      "sha256": "6a4d53e3af5f8f66cb83074eace58d5862e9fef10cda52d9e461f41340eaa29e",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bel_Tal_BA.msbt.zst",
+      "sha256": "16aeb95835ad0fadd296cb98f9e33b370950dcf7ae034352637ac77026f8d325",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Hal_CB.msbt.zst",
+      "sha256": "ffecb88e67ce230facef2c5a865c28813bca1656c8ed185ec8f5761de59f9744",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Lil_CBA.msbt.zst",
+      "sha256": "d1ed4f66cbbc7f02f562bccd042e2c254409fc9675e7359a50c1272bc2394660",
+      "entries": 82
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Lys_CBA.msbt.zst",
+      "sha256": "039103170550f2f3b8f8353b6ee0a7e4c6adb1e1fac53d00c14fd1e97cec3634",
+      "entries": 91
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Ned_C.msbt.zst",
+      "sha256": "1bde9f58fb8919ea13461ba107206f7feabf776a6766c78894499b1907d46ae0",
+      "entries": 30
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Tob_CBA.msbt.zst",
+      "sha256": "86670be0fb9aa80880122f81c29304240c15f3ef5d99578ed2494285a3cd2c8e",
+      "entries": 81
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Bon_Tro_C.msbt.zst",
+      "sha256": "89512889d27002282361daf4f0731659f04ee2c0725bd94e707bc5bb2193ec62",
+      "entries": 30
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Buc_Dai_CB.msbt.zst",
+      "sha256": "9558289ed11331f159a0bc9a9e214ff25b1049f9cc4126e13a89c17792e2b248",
+      "entries": 58
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Buc_Jas_CB.msbt.zst",
+      "sha256": "e380efcb481c9663f9c15b705df6679b2e19a68826809a3a0e081aba91598afd",
+      "entries": 47
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Buc_Moo_CBA.msbt.zst",
+      "sha256": "3ef926159dada0cc52c924b94379e41f7994b74135cad420c81137a47f6708d8",
+      "entries": 77
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Buc_Oly_CBA.msbt.zst",
+      "sha256": "241c3fd26031c2a7020025d1e9c2c57021a9abe31a3fc8f8631027be5df62752",
+      "entries": 89
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Buc_Sci_CBA.msbt.zst",
+      "sha256": "22e23ecfefd04f8082e4f81af561000f29734f4778d93888a8d9b45c4ddc0707",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dai_Ini_CB.msbt.zst",
+      "sha256": "44a32df8841123f7dd295eff9e53d204be206bb6788bc94b7483b69e6fd34efc",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dan_Ned_CB.msbt.zst",
+      "sha256": "e6f62863eb70e79b21697d2464f74aaa7c4a5a0edde400f85105545ad52b0fa2",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dan_Sci_CB.msbt.zst",
+      "sha256": "001cf72f0bca56d964b79ee642826c41862443dcf932d6e909b0a0854c6bad54",
+      "entries": 58
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dan_Set_CB.msbt.zst",
+      "sha256": "a46d6432536069f5b5dbafb4c7f766f264de062d2ea8f2d0dd01602738984068",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Hal_CB.msbt.zst",
+      "sha256": "43e70efbf6509ece6fa9803dcb723538a1d269450ff66fcae917a26de3282c5a",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Iio_CB.msbt.zst",
+      "sha256": "67a960a0b4ffd3459c7d55c7e7a8db184d51ac07a30dc5ee760503fd0e88d844",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Lil_CB.msbt.zst",
+      "sha256": "868f37f0c232c48f9f52db62fa0ca8658b2fdc22cb723b8e36b99019e34cf2a9",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Nin_CBA.msbt.zst",
+      "sha256": "c28c7819903beecf53b7c5f63233a7ce02a4c5a0292e5da6f7c1c4d6b321bf0f",
+      "entries": 82
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Nuz_C.msbt.zst",
+      "sha256": "5f5d8ea170f2b54a41a346dd53d9a2bfb2420585ce72bdef9789de0b14df78b3",
+      "entries": 35
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Sar_CB.msbt.zst",
+      "sha256": "c7ee9ee2fa2b28e9ae92d841dcfb148b69c611dd314cc816e1ccb87f8d78b07a",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Die_Set_CBA.msbt.zst",
+      "sha256": "616a9552b86b81e7161d78d0c37a1e81e7d52521b3ee112aa647e95d98357a19",
+      "entries": 80
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Buc_CB.msbt.zst",
+      "sha256": "16073e9c26f998b581ee9b40c58f53c84b014a618b288fcbd09ce68d99e01156",
+      "entries": 46
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Cat_CB.msbt.zst",
+      "sha256": "3339a2ef030ee3021fe7f037eac41ac675896656488105692e58ca9d6ac868f6",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Esm_CBA.msbt.zst",
+      "sha256": "318d39fcb8f9d6594baaceb6d746c3cef64053f676cf5869b5bc8c9c8fdc1f5d",
+      "entries": 88
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Fab_CBA.msbt.zst",
+      "sha256": "d8fc06416e7ad1a02d8c43fe3e0d02137de0942cca18a47afabbabb5b73a4f60",
+      "entries": 87
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Hal_CBA.msbt.zst",
+      "sha256": "caa0eef31022110472673ce7aab11e66b5e31af7c4094ad399db7e193a4a8fd5",
+      "entries": 74
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Led_BA.msbt.zst",
+      "sha256": "e36001c2a91fa8200f9a2a47d9fb7828dfd05b8693cec8680d4be279cf297d1e",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Mic_CBA.msbt.zst",
+      "sha256": "449df22e708be2939942f41f81db5740fd0adc093bb0c6285043bd2b5fd7c6db",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Seo_BA.msbt.zst",
+      "sha256": "ea2ae0ecfa621a834abc0be3f2537b5d757d820fba6c106b666fc266c9a71526",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Set_CB.msbt.zst",
+      "sha256": "64864b245e5607a2c1777320b90b52b0a8c9fd87359c13d85e9ec6ae4c800a4a",
+      "entries": 65
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Dit_Tal_BA.msbt.zst",
+      "sha256": "3a43eccf6a3c253643b903fe7e5bc45a34fc8ee03e8c6a94a7d73504edf190ad",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Dai_CB.msbt.zst",
+      "sha256": "27d55dd0e890b833ffe9218e074f1a6cafe671e6850f08a128e91980bd8b0617",
+      "entries": 46
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Die_CBA.msbt.zst",
+      "sha256": "bc5e8838c8fe8f259196d5721035acd9eccf822480811165663f0f8bd280875a",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Kir_C.msbt.zst",
+      "sha256": "dbc9947470a158a4375e3b3bf23b44c39bf8bcc639e0b6e4955d59ac66ad5dee",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Lou_CB.msbt.zst",
+      "sha256": "d418c60a0f1402359595d66511a2f5da4d538318f8564939e402e46230fd17dd",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Lys_CBA.msbt.zst",
+      "sha256": "6d05bc5dbaf7d79114120843fa779846e651ec19c37570a1d288df9f5fd7ba21",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Esm_Mic_CBA.msbt.zst",
+      "sha256": "2079426814a8dfdee8aae180c0aa9d6ddeb22078e323a6a4c46d75ae41aea40a",
+      "entries": 87
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fab_Esm_CBA.msbt.zst",
+      "sha256": "4e6b170cb68395bb4e77890068f3553f64f838caed1b2c6729340710acf9d16c",
+      "entries": 92
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fab_Hal_CB.msbt.zst",
+      "sha256": "d394d1d08064d90a54548e265107dda8ce748692bab74345aef2abee2186db3b",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fab_Mic_CBA.msbt.zst",
+      "sha256": "1fb638b93e357453b84ed3935e8710c2a463326915355a9a1f0a8491ebd5f78c",
+      "entries": 72
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fab_Naz_CB.msbt.zst",
+      "sha256": "8ed4997feb58be572ad072c0606a006699119b1cc0fba99983f5fcbb4c034e63",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fab_Tob_CBA.msbt.zst",
+      "sha256": "79ed3b3f6020502289bf366e3adca22b928d09dce98436733f9654aff2dc8f61",
+      "entries": 90
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fia_Lys_CBA.msbt.zst",
+      "sha256": "615fcc867ef31857df672fe3f9d0a3753baacce18887a1b66f1678b5fad6c09e",
+      "entries": 88
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Fia_Oly_CB.msbt.zst",
+      "sha256": "8852d71b513eb0fc440bc745c456421ef76269b5ac7969328ea7af9194e3b423",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Ale_CBA.msbt.zst",
+      "sha256": "1c8769644b1af114d6c6fc93310ea9350b08341a53c6dff8adea605e2b8df24a",
+      "entries": 75
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Dan_CBA.msbt.zst",
+      "sha256": "61f324f41dfae2652b861b3f11b2a20469e40d3ffd61e4373e805c6eb31f2f89",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Lil_CB.msbt.zst",
+      "sha256": "b04955f95582c31d4dd253a780085760dc194859e67fe2bca226f28c404c6eb2",
+      "entries": 50
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Lou_CB.msbt.zst",
+      "sha256": "a9f919dacdd5f4bee476dd0770081799c9799d327f4446835323890130357314",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Urs_CBA.msbt.zst",
+      "sha256": "7553e44b6e5a14c5074d6bbbde9058954ddb57eddd33d98581b662c20712fb1b",
+      "entries": 80
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gat_Zac_C.msbt.zst",
+      "sha256": "819d8f0048c8cb16bf90f4af088314684d5aa127f31bc59f25d7d615c6c7e1e4",
+      "entries": 30
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gol_Dan_CBA.msbt.zst",
+      "sha256": "93f2cdd46bd382026bae40b206a48f6325e44a0e6162bc32a7cb198ca757b2f3",
+      "entries": 77
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gol_Gat_CBA.msbt.zst",
+      "sha256": "3b49d148609344af5674b41fb2db1f17676d3cc21c7673eee93b9d1f13c504b4",
+      "entries": 74
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gol_Lor_CBA.msbt.zst",
+      "sha256": "b0bd13a7aed2a8d9ff45e2aa7c7bbdfed20026493419e0b0306a77f11ba5eaa4",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gol_Noc_CB.msbt.zst",
+      "sha256": "d5dd6c765314f358e1244b9b325cc36361fc1828fd407ea40480197b2b5be502",
+      "entries": 50
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Gol_Oly_CBA.msbt.zst",
+      "sha256": "ff79efbcd88706bb22a2e2d21636e2412884c60bf61534cf2ea1077a98100865",
+      "entries": 86
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hal_Zac_C.msbt.zst",
+      "sha256": "3ba3b518149d15fe1d4730924225ba5084619ab5d393900a7925b0b5565a54e0",
+      "entries": 29
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Cen_C.msbt.zst",
+      "sha256": "8033e94a8c75903b8f355df0b5b4126c0220609178c3c260a889d445972d6180",
+      "entries": 28
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Gol_CBA.msbt.zst",
+      "sha256": "3200548f5a73d92315e362a0bda8053bca48fcb60b34b924325a66f36a377bcc",
+      "entries": 92
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Lor_CB.msbt.zst",
+      "sha256": "4a62b576083895b69cb810b6dcc7e7d38a0b77ef7f22b508402dff7d86771792",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Naz_CB.msbt.zst",
+      "sha256": "dc311e28fc15e6eeb065854a3f0957cf98ef5ac36fa8736f6c7df1d37aa32724",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Pep_CB.msbt.zst",
+      "sha256": "34d74a6c7647043af22e9b3f69853cd3375302492c4f213a8742c4907fbe30ed",
+      "entries": 69
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Hur_Tob_CB.msbt.zst",
+      "sha256": "04b9dfe3f96d82ae45dd9001e4a90eefba607de036160547353d5746e4b121ff",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Ale_AS.msbt.zst",
+      "sha256": "9b6c18b6e67a891924049cfdf2e2c25d8a8a113425ccf5e218e0b3bf078d4429",
+      "entries": 68
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Bon_AS.msbt.zst",
+      "sha256": "50add5741f42824f6520f28dd7746354e222d1f31d22ea9189a175671c4fa047",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Buc_AS.msbt.zst",
+      "sha256": "5d22dce90fff28376d42bef7c9c40d2d3df5a9b275e104d20611a12193231fc5",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Cat_AS.msbt.zst",
+      "sha256": "518354628e9b288f37fed728f3ba6fe2587f3ad0c792493a0e1283f394ad9b59",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Dai_AS.msbt.zst",
+      "sha256": "7f5aa8ae2d2fdb5d44dcb1619fff5931cc0af3288f951bd00afbdb075aae6ef4",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Dan_AS.msbt.zst",
+      "sha256": "d3a9db3e3fb0925fdc91c6f873ecb1bba39f51b445298af9d56cafd28cdba9c8",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Die_AS.msbt.zst",
+      "sha256": "41c4e22931a293d5a942e46ce1e6c6489c1a429aa51fd8330245dc4b23fd2445",
+      "entries": 61
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Dit_AS.msbt.zst",
+      "sha256": "eb0072601c0d31c16e5e24a2a20478f5227b152e772af5c9d189af7b6536acee",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Esm_AS.msbt.zst",
+      "sha256": "789adc40943a290b1b4a23794bb14dbe54040eb305205b5f2ac427e76a1cdf6f",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Fab_AS.msbt.zst",
+      "sha256": "46dc7f341657b789e256e490f4a2b7a2f8e62784127a13c0aa94140dc3eb9198",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Fia_AS.msbt.zst",
+      "sha256": "3175c1a74c629816f98e0c17ca7ae3974165438edd710322ab618291ecb9a4d9",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Gat_AS.msbt.zst",
+      "sha256": "7b28b28a6215ccf80a4de72d6aaa44f80aad58685c88ff0b9e74318edbe506a6",
+      "entries": 64
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Gol_AS.msbt.zst",
+      "sha256": "eac04b1320a8993f0dbd726cfdb798a98a54ab8977c7fd80c5e04e4b43b2582f",
+      "entries": 62
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Guj_AS.msbt.zst",
+      "sha256": "224f7e6963c61401369ab0131272f763a1147959f225c4a464d6a46b8310eadb",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Hal_AS.msbt.zst",
+      "sha256": "ab31f7b5481ad226a608a241558b68b1af823991e1a6e133ba698abdedd424a8",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Hur_AS.msbt.zst",
+      "sha256": "45a43afc68a2419daad56bb2175da1d0ac2660da341c0a8c9baab75708e9423f",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Iio_AS.msbt.zst",
+      "sha256": "6b51c8ffe4fa47294e0867f06b5b33075972fc91b61a0df27ef9db732efdfc8d",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Ini_AS.msbt.zst",
+      "sha256": "4e1d9e7b3f282fd077aefc44901642ce81a8c371a29d4501ea1b1b74f356098b",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Jas_AS.msbt.zst",
+      "sha256": "6728c800140797dad26e71acdef5723cc7984ab02badb4f9ce85505460eb7c85",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Kai_AS.msbt.zst",
+      "sha256": "f38d8cab89a56046c4a5f7a10f2e13c9142ec9102189ef903b80da5c7099c523",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Kou_AS.msbt.zst",
+      "sha256": "d5b7e753fce235a0ba45e9916cf4ff42a325b89e8777ab2d5df5419c4a02b59a",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Led_AS.msbt.zst",
+      "sha256": "64af46b49f80b5c02e31751ab8a05acc0a6c85ca2746f1fc6512d67b806c2a29",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Lil_AS.msbt.zst",
+      "sha256": "7f4d968157be37f1a827d89e6278c492bc25ce229851792072086795fa94c562",
+      "entries": 50
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Lor_AS.msbt.zst",
+      "sha256": "e08ec4dd166575058a930cd1fddffc510291d9736cee84023c1a4d5ebc799e69",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Lou_AS.msbt.zst",
+      "sha256": "0588491fe84120777857f61adecc94faca212b492062abc669f6098ab196bc13",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Lys_AS.msbt.zst",
+      "sha256": "b8d8d67c5de6ab0319c4865a1eef752b7633d43c878063fe71bae7829b296f9a",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Maj_AS.msbt.zst",
+      "sha256": "1be20bb2a15239940f14e41d9f1ffbb6571470a78c45530250391cb4f923a723",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Max_AS.msbt.zst",
+      "sha256": "a636761a2385ae41203f37f9fad3d6fd12d3f3bae061dd026076a1a5f4b2527d",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Mic_AS.msbt.zst",
+      "sha256": "d621b4559eb6ff503508e76486db2ef051b2d40724519efb9aab1c6d8e65d934",
+      "entries": 46
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Moo_AS.msbt.zst",
+      "sha256": "c3046e93fc2ce91e019538a38b62af9ec27a3294706c0fa9b18fc30a8bcecc35",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Naz_AS.msbt.zst",
+      "sha256": "cc0181b56ea179035d5755febe1d981d059cbf8aa76414f79b811a9df88aae2c",
+      "entries": 61
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Ned_AS.msbt.zst",
+      "sha256": "7eb96d16e254c45b0daf5058466dc8db5329550de0866ee46c033d9774a485e7",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Nin_AS.msbt.zst",
+      "sha256": "f48480eee74d62ccbfb6870c8c63d246b55938b1f1007d33a582e777d57f23ee",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Noc_AS.msbt.zst",
+      "sha256": "6096fa6373a402b7b871944cc7e518d016bc27d0e1c11cd1d69e2d9abdc7d9b1",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Oly_AS.msbt.zst",
+      "sha256": "512ff864b55d16a24f96b7c4d876ec4475351ce46c378489d1214d329fb173b0",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Pep_AS.msbt.zst",
+      "sha256": "130e822ffa259680878f997be4d94509ade94f62340eeebe7692a165e59eb65e",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Pet_AS.msbt.zst",
+      "sha256": "238908515250979314c68297178c0d6c150bc1235f9c4360f7aef643849da84f",
+      "entries": 47
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Sar_AS.msbt.zst",
+      "sha256": "d84b8ad94e0f43b3a7276f849f092c82e088769eb34e44568db9d22d9d0b976e",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Sci_AS.msbt.zst",
+      "sha256": "08c2bb41aa4ef413b8eb7aec77667fcda78f1e6425f6a8740bd1ecb34ac7d6ea",
+      "entries": 46
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Seo_AS.msbt.zst",
+      "sha256": "e30559b60228a2b4f5d509d12bf89b38e590f0b62b880bc2b88d66fa74655930",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Sim_AS.msbt.zst",
+      "sha256": "090f38ff9a4da4352d5be2f99a5bef029505ce06ce42906e22178c0ab13c8188",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Sop_AS.msbt.zst",
+      "sha256": "707f70e30dda3666c34970c5624a652d48783e0ae6f14156018b25c372a3c730",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Tia_AS.msbt.zst",
+      "sha256": "15dbec866d514c9c94490c7a62b2abaef79790fd71e7d9df1c3aeb60f70aef84",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Tob_AS.msbt.zst",
+      "sha256": "845ec86c36d267ce9b0dfdf3a278d43653374ba18a33e7f91664982d14e8b4a7",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Urs_AS.msbt.zst",
+      "sha256": "4fdd67b1ee68cbcda2b8aa98cc0b4265bfaccc7de0be248b7975680f9e3c0d7c",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Ven_AS.msbt.zst",
+      "sha256": "d7f130df54560d3eaf1ca24a3826262710afdc0038b00be7abbc9877bedae371",
+      "entries": 62
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Yan_AS.msbt.zst",
+      "sha256": "36dda767e7d47ed1053a5a3dd73ae3bcfe9a9051277ea537bb98f714f7c44806",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Ism_Zac_AS.msbt.zst",
+      "sha256": "e2596090a5955ffa9156833fe1d092ed1d0be6c4dbbeb2f38c1d2d0ab7c4c7cd",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Ale_CBA.msbt.zst",
+      "sha256": "8e47a6f5a48807ff4f7879b54c284320d1f5137017a6deccdfc8a7712bb61f06",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Anh_BA.msbt.zst",
+      "sha256": "f2e7894e18a1bb9424f0878c723ae0096a26f0f48664d81d31580c602ff4a96d",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Bel_BA.msbt.zst",
+      "sha256": "fdbf8122e23860e2515e2102713e520e6117fdada6c56db0d4cceb23f486f05a",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Cen_C.msbt.zst",
+      "sha256": "b8a1f049ab8c51aa4fe059712fbbb3edcd81bbc53a3c78b4b2e7284561057102",
+      "entries": 31
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Dit_BA.msbt.zst",
+      "sha256": "0b5e527a059b1df587836611ed629b82b3e8a6c9f73c9ff9e25f19eb2e09e71e",
+      "entries": 63
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Esm_CBA.msbt.zst",
+      "sha256": "a3192f1cae7876a05ab19480e845c492d3987b98dea51e1bb8ce4ddacd026a8b",
+      "entries": 81
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Gol_CB.msbt.zst",
+      "sha256": "6ad4b8318786d3ad54efe6230279986be98cdc6ea4e383a0350bf74aab6a3422",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Hur_CBA.msbt.zst",
+      "sha256": "998f180a1c43c25d250b1ea20396f27402b8a68b3d2c60b9f0b766ca8810d725",
+      "entries": 96
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Led_BA.msbt.zst",
+      "sha256": "ae9b3a1f5de29ca108543af08d2e69bae77f42124087cac0d9fc94be91f59dae",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Moo_CB.msbt.zst",
+      "sha256": "b424eca1b8d35a6c9387b91e0534e686ea6c6615d4e904f5980475a0a593a229",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Nin_CB.msbt.zst",
+      "sha256": "eb259998c9be00c0c38c6a544b435127501f04827571c44dd27d9728939d53d8",
+      "entries": 50
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Pet_CBA.msbt.zst",
+      "sha256": "f7f2f89ff7224046aace50fa5424d28b108f877363fbda5c0391220fd119f8c6",
+      "entries": 103
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Seo_BA.msbt.zst",
+      "sha256": "9540f11cd7cea8c4e891eeb818f9e77bcb4acfabeac405745f9030dbbf8720c7",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Kai_Tia_CBA.msbt.zst",
+      "sha256": "7e4b6100f767ef319fcad2d59a8c50282eaf30f660b001eb9296396c0d4df722",
+      "entries": 104
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Asw_C.msbt.zst",
+      "sha256": "b91d0566b4a55cc5d95dff55dfeffe0de58d7012524c9b7e42e555353471e7c2",
+      "entries": 27
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Buc_CBA.msbt.zst",
+      "sha256": "6278286d31b461d900230208e7979b579dc1330b7b9909965f01e7f9ae08d583",
+      "entries": 77
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Dan_CB.msbt.zst",
+      "sha256": "d88a4c5184fec3f6bf7f28ee38640ddfa3d7f5c7fb73ef922fe362ef168be442",
+      "entries": 63
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Esm_CB.msbt.zst",
+      "sha256": "864d179ae8769f30b7eea1cef9cf20cee94600c2f1c84b9a08f6021ad0405190",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Guj_CB.msbt.zst",
+      "sha256": "8418e0d6f3f54884e5de9aac69866db4b08c45cdbd0b99d4409a657e315abfcd",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Max_CB.msbt.zst",
+      "sha256": "b64f4358e202386276a2b6c9870cd4a2107283167443e07e2d046d47af679d0c",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Moo_CBA.msbt.zst",
+      "sha256": "bb30e02cf0e3f17f519e0d89a44f848fba499c1b62a8386c4f91944e4ffd9350",
+      "entries": 75
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Oly_CBA.msbt.zst",
+      "sha256": "4b9a39ba119acef1d907b818d629c10222f9f69bea1f7a03b937c9c4f420ec59",
+      "entries": 74
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Orh_BA.msbt.zst",
+      "sha256": "30e241fb43bbde61aafe0a65800309fce6529e52f9eaad2c4a55f14bf6461140",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Sci_CBA.msbt.zst",
+      "sha256": "c05aa389c193fda37acf68ef2c7c5940cc973292390ef08b964bc96b4f623778",
+      "entries": 75
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Led_Tal_BA.msbt.zst",
+      "sha256": "f75713e10fac2736ee38c98fef3043d7b8372563850c2ae297e2ff02192f9e9c",
+      "entries": 69
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lil_Lys_CBA.msbt.zst",
+      "sha256": "af1550f6fe4624cc433af568b25972f189ed0363e1e7ef2005dc5ff036c8e4e0",
+      "entries": 93
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lil_Moo_CB.msbt.zst",
+      "sha256": "509176ccbfeb7d2897785ebddbae5f4d5791cb23988ca4abf88d16fc16409b0e",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lil_Ned_CB.msbt.zst",
+      "sha256": "638d05ace6d12805975ba3ff1a82dfc862b330047e1858bd2b949ccff97b02da",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lor_Sar_CB.msbt.zst",
+      "sha256": "b4627650f9b4bb640a410c81b8599cc2132a8ef9c826b09c5b990e5b42cf6162",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lor_Set_CBA.msbt.zst",
+      "sha256": "8759b06d1889137ad5f68851ecb17b99b610da7138ab27a8622673228f838be2",
+      "entries": 94
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lor_Tob_CB.msbt.zst",
+      "sha256": "0edbf44478d0947ca22c38eebcaee02e0ac14e0849498328976e391425c276cb",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lor_Yan_CB.msbt.zst",
+      "sha256": "7607f60596e272fb3edb36f1f20d6de609bd1dffd44bb59db41471d262442f82",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lou_Buc_CBA.msbt.zst",
+      "sha256": "69b8d25bdf164c32a0913385b572cc67f2d524abbda8584b1672dc622f419164",
+      "entries": 82
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lou_Fia_CBA.msbt.zst",
+      "sha256": "23364100c6ad2253ee257355a300eb4497b37ef5a1ab826dcf7d6e2412808262",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lou_Set_CB.msbt.zst",
+      "sha256": "be71767be42190d6b7014e2c2cb70f035d7bb7e555f4c88fb8a71fa8f350f57a",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lou_Ven_CB.msbt.zst",
+      "sha256": "d739b5e6da74d6ef300f46ea36f300fbd79b7527f65928e58fbb7a902ceac868",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Lys_Cat_CB.msbt.zst",
+      "sha256": "1f2ef8119b6eee9d57b421cf08756f592e4a036becee11941e46f6b8f754e65a",
+      "entries": 63
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Buc_CB.msbt.zst",
+      "sha256": "427bdcf1d00fd173ef043e0525c50a64d9b87c8d47228b1c9c3ec0865bd2ee69",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Dan_CBA.msbt.zst",
+      "sha256": "083345e66f1278382ac2e9bd7e5169199d5d2498de46381c001d12526b75cdfe",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Gol_CBA.msbt.zst",
+      "sha256": "5f0878b4a6bd3c1f99af40c5ca67b6979568b026abee6dc8c967348883e90c79",
+      "entries": 76
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Hal_CBA.msbt.zst",
+      "sha256": "97522eed22f9ebbfa5d2eb67ea3efe2c0e0b37b1463aa8a291c336966b7fc14e",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Mic_CB.msbt.zst",
+      "sha256": "c6ee0d822e6bce82aa06d51459ef87a32ee4c820a9aaf0bd193ea7e8d7fd3009",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Max_Noc_CB.msbt.zst",
+      "sha256": "e0418b3067624983c00aa65d800920f7b81f9a8aa603f11228436d8c44ba51cb",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Mic_Guj_CB.msbt.zst",
+      "sha256": "75cc06895b771de3d20231f9b6a17d03a490778998b61c2dc1b0baeedc3187bf",
+      "entries": 56
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Mic_Lor_CB.msbt.zst",
+      "sha256": "221238731f353fdade990f0022ee785e358257034de7776022c4f362bea1a174",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Mic_Moo_CB.msbt.zst",
+      "sha256": "a986f00f06ba625a32483fb002bf2998881dd66924632a4be3ebcdb103ff0d50",
+      "entries": 67
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Mic_Sim_CBA.msbt.zst",
+      "sha256": "7b0767cb8d1bf10f2e516998d2fcf9748d4a8e42c4a60c9fc79b9fcb60d2e938",
+      "entries": 69
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Mic_Sop_CB.msbt.zst",
+      "sha256": "c4febd4ec8dec7379624c19e82954481aa44c94d5afe0e0a5cba089abaebcaa5",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Moo_Guj_C.msbt.zst",
+      "sha256": "7a812c6c2ea2f102a260b7af79a714778d81a3cca947c05a8ab2db2d24f00214",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Moo_Oly_CBA.msbt.zst",
+      "sha256": "3ef320841ca63ffedc4c0604c557a6588c9f07f5fe36fe0042d34361b0a6ee2f",
+      "entries": 83
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Moo_Pep_CB.msbt.zst",
+      "sha256": "0e81d89a9f5d374027d01cc75fe9876c779ad4081426279af11278e595fef8e5",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Nat_Hri_CB.msbt.zst",
+      "sha256": "f2bb503cff7105fbea233045591d9f6d7bb26b32d918e032295e78ccba5d76c4",
+      "entries": 46
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Naz_Dai_CBA.msbt.zst",
+      "sha256": "9d2ba68f314d562bbac88a9657f6d59e848b28051bfb23e4829afd898f3e257c",
+      "entries": 84
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Naz_Hal_CBA.msbt.zst",
+      "sha256": "f6e622431776f9dc84d5db7cd4e2499e2c2bc44372eea71ddc5d13e32e4f8c23",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Naz_Maj_C.msbt.zst",
+      "sha256": "8330f011b7c481fb75d07bfdc598648ae36e6c95350cb428eba3d708e0a6a16d",
+      "entries": 30
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Naz_Sar_CBA.msbt.zst",
+      "sha256": "ace804c5442985d5e190787e306fd9aa42e3e7a06daafd76ab5c72bbf33c47d2",
+      "entries": 91
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Nin_Lys_CB.msbt.zst",
+      "sha256": "67c42b78ae842643b31d76edd1790cff42f76f657d71e12dd04cb528696dfff0",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Nin_Pep_CB.msbt.zst",
+      "sha256": "6e7c5657f3eee45538ae0614d6813bc133de2d2a495b0d4dc5ee339c5b72e799",
+      "entries": 48
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Nin_Sci_CB.msbt.zst",
+      "sha256": "8231b2671dd6e84ebff1ffe6823bbda142e0ad20799cb5a35335e5eaa50dbe05",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Oly_Ale_CB.msbt.zst",
+      "sha256": "964b4ad9307a87310803ed11e3da33d9fb134e8e5ff7c1694beb079ea51afbe1",
+      "entries": 65
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Oly_Hri_C.msbt.zst",
+      "sha256": "231bd1d89c7348db5d6a72646854d8df30dd30749f95071969e25c0fc4a80bc0",
+      "entries": 25
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Oly_Jas_C.msbt.zst",
+      "sha256": "2e26b569b80138c01b7d8672ba429906f1662d45ed23976391169d89505b4428",
+      "entries": 25
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Orh_Bon_CB.msbt.zst",
+      "sha256": "d95d44f41365bfb6c9454ff2e34a7630e14a04e40d2e61dd8328234f72294bb1",
+      "entries": 50
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Orh_Fia_CB.msbt.zst",
+      "sha256": "ba50dd44f45b33d5cd45213a35ab2a12d452c3ceb9d14ae1bf212e917e3ac6c1",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Orh_Hur_CB.msbt.zst",
+      "sha256": "0b06c9ac93b4abee98322a245ebf662d43cc67026002dd60c726c9cc920c1948",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Orh_Maj_C.msbt.zst",
+      "sha256": "c78467fdb2d200ef14f2289efaba4517d2f97d3274edfe7fcb1915879e5bc663",
+      "entries": 32
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Orh_Nin_CBA.msbt.zst",
+      "sha256": "ff0a5965ea00b31e60d759de0b261be8cf17072f26473db2bf304c5980eaa235",
+      "entries": 83
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Dai_CB.msbt.zst",
+      "sha256": "5a7c6af2ff3312fca57eeba40323987bab004fb7b70c76d312b983c9a91783c5",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Hur_CBA.msbt.zst",
+      "sha256": "3c9d34a74f62e462ee528062eef859611c61c1dcd505626156cceea780ed1261",
+      "entries": 88
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Max_CB.msbt.zst",
+      "sha256": "a454514105406bf8420d263e916ef6507d976d5a11a53e33a3831db24210b5ea",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Moo_CBA.msbt.zst",
+      "sha256": "eb5f74478754f08751524d49d2a88c7521148485d553a9aac4feea815d074b5c",
+      "entries": 75
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Nin_CB.msbt.zst",
+      "sha256": "ee1787eccb95b1ba39b673f39f800143541da6bf1b015c72695487459981161b",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Sop_CB.msbt.zst",
+      "sha256": "e194d3379728172484577509a5e4073db9419ddaf1d540e720f490e5fc10e31f",
+      "entries": 51
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Pet_Urs_CB.msbt.zst",
+      "sha256": "f3f20925e171f53bfec2e788dcf50a4b932721c412a8e461e56fd0ed13f5792c",
+      "entries": 49
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sar_Hal_CBA.msbt.zst",
+      "sha256": "2ddbf290169eb79e41ecb524592a7865e39303ecdd9be0115a9a6f667131bbc5",
+      "entries": 86
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sar_Kou_C.msbt.zst",
+      "sha256": "63b4f038ca48409371cc5f949b25ce037d50ad6be4af9d9726e849fd182f2bfd",
+      "entries": 34
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sar_Yan_CB.msbt.zst",
+      "sha256": "0063c3ed152217d7a27dacb876eaf2e71a92ed851618044e74d76f7fd12a311f",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sci_Ale_C.msbt.zst",
+      "sha256": "d0f1220f4688d55d739d03dec2cea56e8f3fa4319ce0bc96480b9c641f780928",
+      "entries": 21
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sci_Moo_CBA.msbt.zst",
+      "sha256": "f263fac4fa57f93dd7c46ae6cca3eb35833e52a6cceb371867921f0550cbf73b",
+      "entries": 71
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sci_Oly_CBA.msbt.zst",
+      "sha256": "2002db1c580f4a6766478c59e1a932eb24ea04f91f896a7e9ae875e4726bf5e6",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sci_Sar_CBA.msbt.zst",
+      "sha256": "2de9cfae08ccd696f89487a35123ec0a397ac6927ca0734934bc35f40d7ec703",
+      "entries": 73
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Ale_C.msbt.zst",
+      "sha256": "4dfb6435827f402ab57a3634e3f656bc9b106087b45557ddd227e13389ccf351",
+      "entries": 25
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Bel_BA.msbt.zst",
+      "sha256": "e1b0b26ba078d5faf34fe5ee5b0e9bf4b559c61ee12c17bf1474356ded2c240d",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Bon_CBA.msbt.zst",
+      "sha256": "3fa7022096a05c7ae1fac828d9ae4364df8cf9ae26835baf3af17399a5151755",
+      "entries": 92
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Die_CB.msbt.zst",
+      "sha256": "edf9e2e45a6f7c286a9e1eca113d9f8cb14dbf07fc6996130c881835e5c8a67a",
+      "entries": 47
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Led_BA.msbt.zst",
+      "sha256": "ba77ff3926db7a6b2e66fac516460559cab2930f51111c64d801911ec1af6501",
+      "entries": 66
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Lil_CBA.msbt.zst",
+      "sha256": "966314b6d1893e39327c5ead64427ca5f8fa6c1269f4f20f4a080cb9618c32a5",
+      "entries": 95
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Lys_CBA.msbt.zst",
+      "sha256": "04d3544ff3f2421fb3086b713bfb05bc51d55e9375a645e8cffd670b703f9f6f",
+      "entries": 75
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Naz_CBA.msbt.zst",
+      "sha256": "93dc42f80a2074f38f2a7436c2def1235b727bce50afaa349b9ed56b63046212",
+      "entries": 80
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Sim_CB.msbt.zst",
+      "sha256": "77ea73fd5af2090e0d6e06604f33902621f9d1b7cbd9fb0f1652328907738349",
+      "entries": 57
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Tal_BA.msbt.zst",
+      "sha256": "70819a5a9baf6a84dd6ef1bb2b36bf4ece389d83c32dd7f192dfee124dfe3e0e",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Tia_CB.msbt.zst",
+      "sha256": "dd6b46bf52d00928eb055ae926248fa88c4d11971ca856824a3633d50d59269f",
+      "entries": 59
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Tob_CBA.msbt.zst",
+      "sha256": "5b6c4be8900bd1ef8cff7abe06c2ff4b808e2daa3b8ddef810ebf60ff69a6a6b",
+      "entries": 87
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Seo_Tro_C.msbt.zst",
+      "sha256": "b05c847d2cff6613b3b7dfe5c7bfebf2dc441a36205f04f87dc21cb1eac9ab79",
+      "entries": 32
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Set_Dai_CBA.msbt.zst",
+      "sha256": "2ffb69b3f7ee28c13e4ddb0cf3ec0d5806dce8283e91a8864e7e607e6e1f4f57",
+      "entries": 78
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sim_Fia_CBA.msbt.zst",
+      "sha256": "47e336bcce48b80ba3ac05de506c4a202b11af657532df687179bd7b85ab33b2",
+      "entries": 74
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sim_Lil_CBA.msbt.zst",
+      "sha256": "dd1e28417da74aa2bfb58097572794473e319c96bac23bd91fe463194e2c725f",
+      "entries": 68
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sim_Lou_CBA.msbt.zst",
+      "sha256": "68ba2ab9b6abad05ccb0c6166fe1d1cd1158fa0ce70c2aaedcbaf7117d42b88d",
+      "entries": 87
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sim_Nin_CB.msbt.zst",
+      "sha256": "629363e64098ae0f1820e52dd50035baee382b395abfb0f78855240ed375d6f2",
+      "entries": 55
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Sim_Zac_C.msbt.zst",
+      "sha256": "0c0b308a2acb3d44de16726e7e636c0f1290a78f3a382c3a56d45c7ff7c7f4e0",
+      "entries": 23
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tal_Dan_CB.msbt.zst",
+      "sha256": "782ae88a5afdf49b509378ee3eca807f72a0c59935db4ad2b02c7ff8dae359b8",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tal_Fia_CBA.msbt.zst",
+      "sha256": "86e70ef43cec56d4bf640f74942f58107cf009b52507ac28c667f11fe0d9931f",
+      "entries": 91
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tal_Lil_CB.msbt.zst",
+      "sha256": "a744c698e1e306c6584e6658f2b502be83374ce13af348a8ea961d570862e56a",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tal_Sim_CBA.msbt.zst",
+      "sha256": "3ea8dc6952904d5a90bd898360957b9357dc33cd8025dc67b4ae12157dd6a769",
+      "entries": 76
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tal_Tia_CB.msbt.zst",
+      "sha256": "82e7697e1b5192814d370408215a27c6584485af70855f1b75d90ae97f820f35",
+      "entries": 58
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Bon_CBA.msbt.zst",
+      "sha256": "cb4e06de9eb8e82f9854d372b75e17f60f3d49f186926db7cd69c03a19d70f0f",
+      "entries": 99
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Hri_C.msbt.zst",
+      "sha256": "75c5e212516c0e64445830232244f12df51684b56ff94ffd67de9499eb9646d3",
+      "entries": 29
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Hur_CBA.msbt.zst",
+      "sha256": "ec7df5a2eaf67129c6f6d6b0e9ebb243caab5af49661448e445420fff0ead7fb",
+      "entries": 95
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Iio_CB.msbt.zst",
+      "sha256": "e05c65bafd079fff9cd7bb70427a8997b6720e9410b3345d77cd712eef577462",
+      "entries": 53
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Lou_CB.msbt.zst",
+      "sha256": "31424e6a33091263376cbd0b6b9ea8e680f0d5c0251534b5be13b1c7775f46ca",
+      "entries": 60
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Pet_CBA.msbt.zst",
+      "sha256": "11edaddad1d32f3c85a42ab134a728759586fda725f3a88dde06aad8f28e4072",
+      "entries": 101
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tia_Set_CB.msbt.zst",
+      "sha256": "6c7b2ffe23af271ac9004f59e24889369f741b8705bcc26cd91fa33e8fe5bc8b",
+      "entries": 64
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tob_Lil_CBA.msbt.zst",
+      "sha256": "d3ef29bd1c74ef52cf87f5da382359d2190b984c1b8a0f37fd7dc27d14ac5ab8",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tob_Lys_CBA.msbt.zst",
+      "sha256": "3292e691a564d37aae3dc563cdb3ec19771a957ad65553a14843ce7e36c8cafa",
+      "entries": 79
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tob_Oly_CBA.msbt.zst",
+      "sha256": "3c0f6c2cbc376012221d4598c98faf5e920261dd9b2e137e8d7b605d20bfe6d5",
+      "entries": 86
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Tob_Sop_C.msbt.zst",
+      "sha256": "a06b904297e301c61af3ebcf5e764a9009ec9134eed7945429fd7adeca8794d7",
+      "entries": 32
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Urs_Bon_CB.msbt.zst",
+      "sha256": "c620e8626056f329520deb7700e36143816c28b5eb3813724002c31c34ab8e1c",
+      "entries": 45
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Urs_Fia_CBA.msbt.zst",
+      "sha256": "50be14769a0663eea0550a8aa0e524f7d5afdf9064be5aa2a84131e338787cf2",
+      "entries": 89
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Urs_Jas_CB.msbt.zst",
+      "sha256": "e6f993647498ee966f8f1fd11c6ac37b2ae87b4e93f008acba9036c1d7be0554",
+      "entries": 52
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Urs_Sci_CB.msbt.zst",
+      "sha256": "ba279700afe10f77c12a6fe11bbec25d12405ef2a4df8fa0973942623c9a4a67",
+      "entries": 54
+    },
+    {
+      "path": "romfs/Msg/USen/SE_Urs_Sim_CBA.msbt.zst",
+      "sha256": "9a52e70d0f8827c24d97f5fa59d698b788d5e593c5ba32bd4f1ea13821ce8be9",
+      "entries": 77
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_0_XXX.msbt.zst",
+      "sha256": "202dcb267ad22b75989ce0b45443e067dd535f0d59cf75f646a55478d98a10a2",
+      "entries": 3
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_11_Kai.msbt.zst",
+      "sha256": "27f925eb543bc130038d6070ed567103179f7d51e53763063b60279aee71f8dc",
+      "entries": 47
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_12_Ditlih.msbt.zst",
+      "sha256": "e377e513dea03209234754a0f5ce03b66990d7854e1c5b3772060935839091bd",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_13_Seodola.msbt.zst",
+      "sha256": "a0b60d75e742438e517c1e02b867307b48de915006ffe2087e3ae4f2406a515f",
+      "entries": 33
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_14_Leda.msbt.zst",
+      "sha256": "bcbc477b4dfde3b53e8bcfffc0db8459b6d4bfbdb993a12a8c384e028e7a763a",
+      "entries": 26
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_2_XXX.msbt.zst",
+      "sha256": "351eea3fc730b561e401dd041b154e20fa6a3eabd5624de08392a44b243717fc",
+      "entries": 7
+    },
+    {
+      "path": "romfs/Msg/USen/SUP_3_Ishmal.msbt.zst",
+      "sha256": "6b2f682543bf6e31c5f9d954409ebf99bb686a9a69e7c72bf5eab88c1c9fa38a",
+      "entries": 6
+    },
+    {
+      "path": "romfs/Msg/USen/Scout.msbt.zst",
+      "sha256": "9b3af860e020f0b04ae311699f84efee1b4f8e07ba2855745360aa2e5d353620",
+      "entries": 1803
+    },
+    {
+      "path": "romfs/Msg/USen/ScoutInfo.msbt.zst",
+      "sha256": "ce5de72a9fd393404ee5513e54574c639a035f61adac966f063d9d58fb0c8e3b",
+      "entries": 86
+    },
+    {
+      "path": "romfs/Msg/USen/Serve.msbt.zst",
+      "sha256": "2c509cbdac50934ac28e6e619bb58463dc067d8e3791834716efea3da7f07b7b",
+      "entries": 770
+    },
+    {
+      "path": "romfs/Msg/USen/Shop.msbt.zst",
+      "sha256": "de3051d36eb49372901e3c16d3cf2d5ae8a5e6959e9ec733430b2707f54d0ad9",
+      "entries": 261
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Anhatolyah.msbt.zst",
+      "sha256": "14979aacfe4ebc7526cd15aa60251b62c6e6831b17a52fdb4233343c660bb2d1",
+      "entries": 131
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Beltran.msbt.zst",
+      "sha256": "75ff62140bc711506842d34bb2d9c43d3c404507ae943dbfa8acab257db36f1e",
+      "entries": 166
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Ditlih.msbt.zst",
+      "sha256": "3ef701e03fbee1038e5fa1b59ecc8ebee043026d3ff90d9cef302e10727c1f5a",
+      "entries": 92
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Kai.msbt.zst",
+      "sha256": "e04e882aee7191e7e1600d8421960166b0552c5b8b2615310892cd5bf5530359",
+      "entries": 127
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Leda.msbt.zst",
+      "sha256": "b43b92c1be9345b20cae80217f2ea3d7d851c5d8558f3d968ed3efff9790d09d",
+      "entries": 128
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Orhel.msbt.zst",
+      "sha256": "c790efe184dda3f0ad7e542825421f473f61e4fb24c1e94174d65f88f5d5b800",
+      "entries": 145
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Seodola.msbt.zst",
+      "sha256": "94fd6088dca110b04bbb631b4d9929d5379afee7f791b2ffae289c94c9d02335",
+      "entries": 147
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Soleil.msbt.zst",
+      "sha256": "b0cceedaf5ec1ffefc14439256cc423084b55ca1f9c5c000ba6b9e3159d188d6",
+      "entries": 254
+    },
+    {
+      "path": "romfs/Msg/USen/SideStory_Talimun.msbt.zst",
+      "sha256": "900f7e463b9d751dd32f6ea0fe84e031854efa8c96ecbaf5dd13db3710eed416",
+      "entries": 162
+    },
+    {
+      "path": "romfs/Msg/USen/Skill.msbt.zst",
+      "sha256": "ab752e555aaeb196886ac999ce4435ef31148c2565a3e696749a67a70ab271ce",
+      "entries": 2208
+    },
+    {
+      "path": "romfs/Msg/USen/Spot.msbt.zst",
+      "sha256": "bee65c4b9fcd992c083b82476b768e9d8c28a0f239ad308be04790eea86de818",
+      "entries": 723
+    },
+    {
+      "path": "romfs/Msg/USen/Stage_Act.msbt.zst",
+      "sha256": "0ab8d15f3ddb037bc2fd8facad64279296b907c0a44876bde789cf591c788a2d",
+      "entries": 276
+    },
+    {
+      "path": "romfs/Msg/USen/Stage_Watch.msbt.zst",
+      "sha256": "ca7d6ba7aa1266f1eec0a928d05f880170ec830cf612cf57cec6119fe8e6d92b",
+      "entries": 207
+    },
+    {
+      "path": "romfs/Msg/USen/SubLobby.msbt.zst",
+      "sha256": "cfa6e6c8afd30d5f69dfc136fed3eb78dcf95ea18a16736698fbefbe5ec81b95",
+      "entries": 478
+    },
+    {
+      "path": "romfs/Msg/USen/SubQuest.msbt.zst",
+      "sha256": "d84d0bb09fc53ab31793d969777c7217ae72f020cab6dc2791b2d31c677daeab",
+      "entries": 1774
+    },
+    {
+      "path": "romfs/Msg/USen/System.msbt.zst",
+      "sha256": "e89238fa73f750398d4d07ebcd94f853e722a2a11e0caaa288125fec4393b751",
+      "entries": 1148
+    },
+    {
+      "path": "romfs/Msg/USen/System_Bmap.msbt.zst",
+      "sha256": "7fc9e69f57094fe520882af11f14cfa9c464b6a5c609fa0d9e280c6037b2375e",
+      "entries": 152
+    },
+    {
+      "path": "romfs/Msg/USen/System_Dungeon.msbt.zst",
+      "sha256": "fe1744cdbc26bd85cdd2201dfe46d3bec8605cf106fea592801b83cb7b663e80",
+      "entries": 63
+    },
+    {
+      "path": "romfs/Msg/USen/System_Facility.msbt.zst",
+      "sha256": "e73923b69e1b60a62a07b3902eb3190bf0fcd18ec5bfe44f0b0cc11d96eda5db",
+      "entries": 671
+    },
+    {
+      "path": "romfs/Msg/USen/System_Gmap.msbt.zst",
+      "sha256": "6833bff99e5eb22abbeca92c0f990284e6eb5806d5b3c38fc460572ae8fe660e",
+      "entries": 343
+    },
+    {
+      "path": "romfs/Msg/USen/System_Hub.msbt.zst",
+      "sha256": "829747f259931e0a75caa07f487004b796fd088be80f308cdc6b5b428073ee3c",
+      "entries": 571
+    },
+    {
+      "path": "romfs/Msg/USen/System_Notice.msbt.zst",
+      "sha256": "77e0caf4b8ac6d77c18b14022f1e10174b9385408f0d25ce6da410d4d36615ba",
+      "entries": 117
+    },
+    {
+      "path": "romfs/Msg/USen/Terrain.msbt.zst",
+      "sha256": "f6d75e528d01475f0d1bfd71528313ca0ba7450858f43aec18d03cc66dfefc73",
+      "entries": 200
+    },
+    {
+      "path": "romfs/Msg/USen/Theater.msbt.zst",
+      "sha256": "e290118e34adfe1e01e10a406d74207a9a4ad5ae0d8d284738dcf65b8e58193a",
+      "entries": 183
+    },
+    {
+      "path": "romfs/Msg/USen/Thermae.msbt.zst",
+      "sha256": "ff3fd0837e01904175153b9cbb1a6cfe1e62f38de389da8a1bf67df001c31618",
+      "entries": 414
+    },
+    {
+      "path": "romfs/Msg/USen/Tips.msbt.zst",
+      "sha256": "8cea69bcca5dbb89b4b2ed185e053584258a5df69bcf04fd1c7a344ef94ec565",
+      "entries": 120
+    },
+    {
+      "path": "romfs/Msg/USen/Title.msbt.zst",
+      "sha256": "dd91269b3c1266cb554a04247094c054a9f24e0b43c5dbc3377e1d352b1579a7",
+      "entries": 1095
+    },
+    {
+      "path": "romfs/Msg/USen/Tutorial.msbt.zst",
+      "sha256": "9e21bbd883eea9b4ec3d47ad05fc0f6d2ba45e14bdef242373eb5c4aa6fbc215",
+      "entries": 1011
+    },
+    {
+      "path": "romfs/Msg/USen/Watching.msbt.zst",
+      "sha256": "d1887c49db2f8b0c698a9380fdfed93d3d1ec16517e8d1bddfca424400e6f8eb",
+      "entries": 260
+    }
+  ],
+  "total_entries": 81102,
+  "checks": [
+    "ZIP CRC",
+    "Zstandard content size",
+    "no Zstandard checksum",
+    "full decompression",
+    "LBL1 labels",
+    "TXT2 counts",
+    "non-TXT2 sections vs matching local English files"
+  ]
+}

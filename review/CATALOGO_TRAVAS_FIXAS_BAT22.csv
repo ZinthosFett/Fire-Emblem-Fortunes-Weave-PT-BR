@@ -1,0 +1,27 @@
+﻿prioridade,termo_ingles,forma_canonica_ptbr,acao,classe,origem,variantes_proibidas,modo,observacao
+01,Answerer,Answerer,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,Respondente,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+02,Answerer's Cry,Grito do Answerer,TRADUZIR_SEMPRE_ASSIM,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+03,Obsidian,Obsidian,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+04,Moonstone,Moonstone,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+05,Dark Moonstone,Dark Moonstone,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+06,Corundum,Corundum,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,Corindo,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+07,Mikaela Redblade,Mikaela Redblade,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,Lâmina Rubra,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+08,Supreme Arc,Supreme Arc,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+09,Rains of Palma,Rains of Palma,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,Chuvas de Palma,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+10,Ribeira Winds,Ribeira Winds,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+11,Kalla's Bow,Arco de Kalla,TRADUZIR_SEMPRE_ASSIM,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+12,Bloodletting,Sangria,TRADUZIR_SEMPRE_ASSIM,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+13,Thoron Gauntlet,Manopla Thoron,TRADUZIR_SEMPRE_ASSIM,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+14,Smyrnos's Channels,Smyrnos's Channels,MANTER_NOME_EN,GLOSSARIO_APROVADO,GLOSSARIO.txt aprovado,,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+15,Cai,Cai,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+16,Dietrich,Dietrich,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+17,Theodora,Theodora,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+18,Leda,Leda,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+19,Balor,Balor,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+20,Fortuna,Fortuna,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+21,Dagsion,Dagsion,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+22,Dagda,Dagda,MANTER_NOME_EN,NOME_OFICIAL_NINTENDO,Nintendo Brasil (politica BAT21),,TRAVA_COM_AUDITORIA,Sem correcao automatica; verificar se o referente esta presente
+23,Windstorm,DEPENDE_DO_CONTEXTO,NAO_TRAVAR,CONTEXTO_NARRATIVO,GLOSSARIO.txt aprovado,,ALERTA_CONTEXTO,Nao bloquear traducao como palavra comum
+24,Salamander,DEPENDE_DO_CONTEXTO,NAO_TRAVAR,CONTEXTO_NARRATIVO,GLOSSARIO.txt aprovado,,ALERTA_CONTEXTO,Nao bloquear traducao como palavra comum
+25,Arc,DEPENDE_DO_CONTEXTO,NAO_TRAVAR,CONTEXTO_NARRATIVO,GLOSSARIO.txt aprovado,,ALERTA_CONTEXTO,Nao bloquear traducao como palavra comum
+26,paralogo (grafia PT-BR),parálogo,GRAFIA_SEMPRE_ASSIM,ORTOGRAFIA_PTBR,GLOSSARIO.txt aprovado,paralogo,TRAVA_COM_AUDITORIA,So quando a palavra aparece em portugues; nao exige presenca no EN

@@ -1,0 +1,14 @@
+# Fontes autorizadas para CRIVO CANÔNICO 1.0 + 2.0 (8 domínios).
+# Não incluir https:// ou caminhos. Cada linha não comentada contém um domínio.
+# PRIORIDADE 1: fonte oficial da Nintendo (idioma inglês ou português do Brasil)
+nintendo.com
+# PRIORIDADE 2: wikis e bases da comunidade especializadas em Fire Emblem
+fireemblemwiki.org
+serenesforest.net
+fireemblem.fandom.com
+# PRIORIDADE 3: bases especializadas em Fortune's Weave (não oficiais)
+fe.mtwildwood.net
+fire-emblem-fortunes-weave.turam.dev
+# PRIORIDADE 4: português brasileiro: referências de terminologia e redação
+nintendoblast.com.br
+romhacking.net.br
