@@ -2,9 +2,9 @@
 
 **Brazilian Portuguese Fan Translation · Tradução para Português Brasileiro · FEFW PT-BR**
 
-Projeto independente de tradução, localização e revisão de Fire Emblem: Fortune's Weave, com foco na fidelidade ao original, no contexto narrativo, na naturalidade do português brasileiro e na precisão das mecânicas de jogo.
+Projeto independente de fãs dedicado à tradução e à localização de Fire Emblem: Fortune's Weave para o português brasileiro, com revisão assistida por IA. O foco é a fidelidade ao original, o contexto narrativo, a naturalidade do português brasileiro e a precisão das mecânicas de jogo.
 
-Independent Brazilian Portuguese fan localization, combining contextual proofreading, terminology review and technical validation.
+Independent Brazilian Portuguese fan translation and localization project with AI-assisted review, contextual analysis, terminology checks and technical validation.
 
 [![Baixar tradução PT-BR / Download](https://img.shields.io/badge/DOWNLOAD-PT--BR-238636?style=for-the-badge)](https://github.com/ZinthosFett/Fire-Emblem-Fortunes-Weave-PT-BR/releases/download/v1.0.0-rc.1/Fire_Emblem_Fortunes_Weave_PTBR_v1.0.0-RC1.zip)
 [![Release](https://img.shields.io/badge/Versão-v1.0.0--RC1-0969DA?style=for-the-badge)](https://github.com/ZinthosFett/Fire-Emblem-Fortunes-Weave-PT-BR/releases/tag/v1.0.0-rc.1)
@@ -24,11 +24,11 @@ Independent Brazilian Portuguese fan localization, combining contextual proofrea
 
 ### Sobre o projeto
 
-A proposta é disponibilizar gratuitamente uma tradução de Fire Emblem: Fortune's Weave em português brasileiro, construída a partir de uma tradução-base e de sucessivas etapas de revisão assistida por IA, análise contextual e validação técnica.
+A tradução PT-BR é gratuita. O trabalho combina revisão linguística assistida por IA, análise contextual, verificação terminológica e validação técnica.
 
 O trabalho busca preservar o significado do inglês original, a personalidade dos personagens, o tom das cenas e a precisão das informações que influenciam as decisões do jogador. Além do patch, o repositório disponibiliza materiais e ferramentas para que qualquer interessado possa continuar a revisão de forma independente.
 
-**Versão pública:** v1.0.0 RC1, baseada na consolidação do CRIVO CANÔNICO 4.0. Trata-se de uma versão candidata, não de uma certificação de perfeição linguística ou de compatibilidade integral no jogo.
+**Versão pública:** v1.0.0 RC1, com a consolidação do CRIVO CANÔNICO 4.0. Trata-se de uma versão candidata, não de uma certificação de perfeição linguística ou de compatibilidade integral no jogo.
 
 ### Download e instalação
 
@@ -187,11 +187,11 @@ Substitua os caminhos de exemplo pelos caminhos dos seus arquivos. O JSONL cont�
 
 ### About the project
 
-Fire Emblem: Fortune's Weave PT-BR is an independent Brazilian Portuguese fan translation and localization project. It builds upon an existing translation base through successive layers of AI-assisted linguistic and contextual review, terminology checks and technical validation.
+The Brazilian Portuguese translation is available free of charge. The workflow combines AI-assisted linguistic review, contextual analysis, terminology checks and technical validation.
 
 The goal is to preserve narrative meaning, character personalities, dialogue tone and accurate gameplay information while producing natural Brazilian Portuguese. The repository also shares tools and editorial materials so the community can continue the work independently.
 
-**Public version:** v1.0.0 RC1, based on consolidated Canonical Review (CRIVO CANÔNICO) 4.0. This is a release candidate, not a guarantee of flawless localization or complete in-game compatibility.
+**Public version:** v1.0.0 RC1, which includes the consolidated results of Canonical Review (CRIVO CANÔNICO) 4.0. This is a release candidate, not a guarantee of flawless localization or complete in-game compatibility.
 
 ### Download and installation
 
@@ -381,9 +381,9 @@ O hash deve corresponder ao valor publicado. / The result should match the publi
 
 ## Créditos e direitos / Credits and rights
 
-Projeto de fãs, independente e assistido por IA. Fire Emblem, Nintendo, Intelligent Systems e os conteúdos de terceiros pertencem aos respectivos titulares. A autoria e as permissões da tradução-base ainda precisam ser confirmadas, conforme [CREDITS.md](CREDITS.md). A liberdade de reutilização das contribuições próprias não concede direitos sobre a tradução-base, os textos do jogo ou outros materiais de terceiros. Respeite as atribuições e permissões aplicáveis. É necessária uma cópia legítima e compatível do jogo.
+Fire Emblem, as marcas Nintendo e Intelligent Systems, os textos do jogo e outros materiais de terceiros pertencem aos respectivos titulares. A permissão de reutilização limita-se às contribuições próprias do projeto. Respeite as atribuições e permissões aplicáveis a materiais de terceiros. É necessária uma cópia legítima e compatível do jogo. [Créditos](CREDITS.md)
 
-Independent, AI-assisted fan project. Fire Emblem, Nintendo, Intelligent Systems and third-party content belong to their respective rights holders. Base translation authorship and distribution permissions still require confirmation, as documented in [CREDITS.md](CREDITS.md). Permission to reuse this project's own work does not grant rights over the base translation, game text or third-party materials. Respect applicable attribution and permissions. A legitimate, compatible copy of the game is required.
+Fire Emblem, the Nintendo and Intelligent Systems trademarks, game text and other third-party materials belong to their respective rights holders. Reuse permission applies only to the project's own contributions. Respect applicable attribution and permissions for third-party materials. A legitimate, compatible copy of the game is required. [Credits](CREDITS.md#english)
 
 **Projeto não oficial, sem vínculo com Nintendo ou Intelligent Systems. / Unofficial project, not affiliated with Nintendo or Intelligent Systems.**
 

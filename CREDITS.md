@@ -2,12 +2,12 @@
 
 ## Português
 
-A revisão, a consolidação, as ferramentas e a documentação foram desenvolvidas como um projeto independente de fãs, com auxílio de IA. A autoria e as permissões de distribuição da tradução-base ainda precisam ser confirmadas. As condições para as contribuições próprias do projeto estão na [política de reutilização](docs/reutilizacao.md).
+Este é um projeto independente de fãs dedicado à tradução e à localização para o português brasileiro, com revisão assistida por IA. O repositório reúne as ferramentas, os materiais de revisão e a documentação da consolidação. [Política de reutilização](docs/reutilizacao.md)
 
-Fire Emblem, Nintendo e Intelligent Systems pertencem aos seus respectivos titulares. O projeto é independente e sem vínculo oficial com eles.
+Fire Emblem, as marcas Nintendo e Intelligent Systems, os textos do jogo e outros materiais de terceiros pertencem aos respectivos titulares. Respeite os créditos, as licenças e as permissões aplicáveis. O projeto não tem vínculo oficial com a Nintendo ou a Intelligent Systems.
 
 ## English
 
-The review, consolidation, tools, and documentation were developed as an independent, AI-assisted fan project. Authorship and distribution permissions for the base translation still need confirmation. The terms for the project's own contributions are described in the [reuse policy](docs/reutilizacao.md#english).
+This is an independent fan project for Brazilian Portuguese translation and localization, with AI-assisted review. The repository provides tools, review materials and documentation of the consolidated release. [Reuse policy](docs/reutilizacao.md#english)
 
-Fire Emblem, Nintendo, and Intelligent Systems belong to their respective rights holders. This is an independent fan project with no official affiliation.
+Fire Emblem, the Nintendo and Intelligent Systems trademarks, game text and other third-party materials belong to their respective rights holders. Respect applicable attribution, licenses and permissions. The project has no official affiliation with Nintendo or Intelligent Systems.

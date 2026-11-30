@@ -1,6 +1,6 @@
 # Fire Emblem: Fortune's Weave — Brazilian Portuguese Fan Translation
 
-This fan patch replaces US English text with Brazilian Portuguese.
+This independent fan project brings together Brazilian Portuguese translation, localization and AI-assisted review. The patch replaces US English text with Brazilian Portuguese.
 
 **[Download translation v1.0.0 RC1](https://github.com/ZinthosFett/Fire-Emblem-Fortunes-Weave-PT-BR/releases/download/v1.0.0-rc.1/Fire_Emblem_Fortunes_Weave_PTBR_v1.0.0-RC1.zip)**
 
@@ -23,7 +23,7 @@ The mod directory should contain `FEFW_PTBR/romfs/Msg/USen/`, with the `.msbt.zs
 - **Canonical Review 4.0** — Screened 64,377 text entries, flagged 1,895, and consolidated 629 changes across 249 files.
 - **Canonical Review 5.0** — Audited the structure of all 522 files and 81,102 entries. A targeted review of meaning in 199 messages found six issues and five inconclusive cases.
 
-**v1.0.0 RC1** ships the consolidated **Canonical Review 4.0** base. Review 5.0 findings and the partial 5.2 review are part of the follow-up work on that base.
+**v1.0.0 RC1** ships the consolidated results of **Canonical Review 4.0**. Review 5.0 findings and the partial 5.2 review are part of the follow-up work on that version.
 
 [Full methodology](revisao/metodologia.md#english) · [Known limitations](versoes/v1.0.0-rc.1/limitacoes.md) · [ZIP SHA-256](versoes/v1.0.0-rc.1/sha256sums.txt)
 
